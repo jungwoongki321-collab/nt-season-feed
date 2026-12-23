@@ -100,7 +100,7 @@ async function fetchSeasonManga(season, seasonYear, badge) {
       } else if (MANATOKI_BASE) {
         matchedPath = await searchManatokiPath({ cleanNative, romajiTitle, engTitle, author });
       }
-
+console.log(`[${season} ${seasonYear}] manga=${cleanNative || romajiTitle} match=${matchedPath || 'NONE'}`);
       if (!matchedPath) continue;
 
       items.push({
