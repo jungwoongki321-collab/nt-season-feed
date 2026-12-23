@@ -1,5 +1,484 @@
 {
   "season": "2026Q3",
-  "updatedAt": "2026-12-23T01:55:21.817Z",
-  "items": []
+  "updatedAt": "2026-12-23T02:09:25.829Z",
+  "items": [
+    {
+      "id": 196187,
+      "title": "슈퍼 뒤에서 담배 피우는 두 사람",
+      "baseTitle": "슈퍼 뒤에서 담배 피우는 두 사람",
+      "searchTerms": [
+        "슈퍼 뒤에서 담배 피우는 두 사람"
+      ],
+      "exactOnly": true,
+      "native": "スーパーの裏でヤニ吸うふたり",
+      "romaji": "Super no Ura de Yani Suu Futari",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFQyU4QSU4OCVFRCU4RCVCQyUyMCVFQiU5MiVBNCVFQyU5NyU5MCVFQyU4NCU5QyUyMCVFQiU4QiVCNCVFQiVCMCVCMCUyMCVFRCU5NCVCQyVFQyU5QSVCMCVFQiU4QSU5NCUyMCVFQiU5MSU5MCUyMCVFQyU4MiVBQyVFQiU5RSU4Qw"
+    },
+    {
+      "id": 207141,
+      "title": "담배 고양이",
+      "baseTitle": "담배 고양이",
+      "searchTerms": [
+        "담배 고양이"
+      ],
+      "exactOnly": true,
+      "native": "ヤニねこ",
+      "romaji": "Yani Neko",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFQiU4QiVCNCVFQiVCMCVCMCUyMCVFQSVCMyVBMCVFQyU5NiU5MSVFQyU5RCVCNA"
+    },
+    {
+      "id": 180136,
+      "title": "추방당한 전생 중기사는 게임 지식으로 무쌍한다",
+      "baseTitle": "추방당한 전생 중기사는 게임 지식으로 무쌍한다",
+      "searchTerms": [
+        "추방당한 전생 중기사는 게임 지식으로 무쌍한다"
+      ],
+      "exactOnly": true,
+      "native": "追放された転生重騎士はゲーム知識で無双する",
+      "romaji": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFQyVCNiU5NCVFQiVCMCVBOSVFQiU4QiVCOSVFRCU5NSU5QyUyMCVFQyVBMCU4NCVFQyU4MyU5RCUyMCVFQyVBNCU5MSVFQSVCOCVCMCVFQyU4MiVBQyVFQiU4QSU5NCUyMCVFQSVCMiU4QyVFQyU5RSU4NCUyMCVFQyVBNyU4MCVFQyU4QiU5RCVFQyU5QyVCQyVFQiVBMSU5QyUyMCVFQiVBQyVCNCVFQyU4QyU4RCVFRCU5NSU5QyVFQiU4QiVBNA"
+    },
+    {
+      "id": 187538,
+      "title": "블랙 토치",
+      "baseTitle": "블랙 토치",
+      "searchTerms": [
+        "블랙 토치"
+      ],
+      "exactOnly": true,
+      "native": "BLACK TORCH",
+      "romaji": "BLACK TORCH",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFQiVCOCU5NCVFQiU5RSU5OSUyMCVFRCU4NiVBMCVFQyVCOSU5OA"
+    },
+    {
+      "id": 210031,
+      "title": "정반대의 너와 나",
+      "baseTitle": "정반대의 너와 나",
+      "searchTerms": [
+        "정반대의 너와 나"
+      ],
+      "exactOnly": true,
+      "native": "正反対な君と僕 第2期",
+      "romaji": "Seihantai na Kimi to Boku 2nd Season",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFQyVBMCU5NSVFQiVCMCU5OCVFQiU4QyU4MCVFQyU5RCU5OCUyMCVFQiU4NCU4OCVFQyU5OSU4MCUyMCVFQiU4MiU5OA"
+    },
+    {
+      "id": 187260,
+      "title": "네가 죽을 때까지 사랑하고 싶어",
+      "baseTitle": "네가 죽을 때까지 사랑하고 싶어",
+      "searchTerms": [
+        "네가 죽을 때까지 사랑하고 싶어"
+      ],
+      "exactOnly": true,
+      "native": "きみが死ぬまで恋をしたい",
+      "romaji": "Kimi ga Shinu made Koi wo Shitai",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFQiU4NCVBNCVFQSVCMCU4MCUyMCVFQyVBMyVCRCVFQyU5RCU4NCUyMCVFQiU5NSU4QyVFQSVCOSU4QyVFQyVBNyU4MCUyMCVFQyU4MiVBQyVFQiU5RSU5MSVFRCU5NSU5OCVFQSVCMyVBMCUyMCVFQyU4QiVCNiVFQyU5NiVCNA"
+    },
+    {
+      "id": 208044,
+      "title": "낙제 현자의 학원 무쌍 ~두 번째 전생, S랭크 치트 마술사 모험록~",
+      "baseTitle": "낙제 현자의 학원 무쌍",
+      "searchTerms": [
+        "낙제 현자의 학원 무쌍 ~두 번째 전생, S랭크 치트 마술사 모험록~",
+        "낙제 현자의 학원 무쌍"
+      ],
+      "exactOnly": true,
+      "native": "落第賢者の学院無双～二度目の転生、Sランクチート魔術師冒険録～",
+      "romaji": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Bouken-roku",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFQiU4MiU5OSVFQyVBMCU5QyUyMCVFRCU5OCU4NCVFQyU5RSU5MCVFQyU5RCU5OCUyMCVFRCU5NSU5OSVFQyU5QiU5MCUyMCVFQiVBQyVCNCVFQyU4QyU4RCUyMH4lRUIlOTElOTAlMjAlRUIlQjIlODglRUMlQTclQjglMjAlRUMlQTAlODQlRUMlODMlOUQlMkMlMjBTJUVCJTlFJUFEJUVEJTgxJUFDJTIwJUVDJUI5JTk4JUVEJThBJUI4JTIwJUVCJUE3JTg4JUVDJTg4JUEwJUVDJTgyJUFDJTIwJUVCJUFBJUE4JUVEJTk3JTk4JUVCJUExJTlEfg"
+    },
+    {
+      "id": 177699,
+      "title": "공각기동대",
+      "baseTitle": "공각기동대",
+      "searchTerms": [
+        "공각기동대"
+      ],
+      "exactOnly": true,
+      "native": "攻殻機動隊 THE GHOST IN THE SHELL",
+      "romaji": "Koukaku Kidoutai: THE GHOST IN THE SHELL",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFQSVCMyVCNSVFQSVCMCU4MSVFQSVCOCVCMCVFQiU4RiU5OSVFQiU4QyU4MA"
+    },
+    {
+      "id": 190569,
+      "title": "천막의 자두가르",
+      "baseTitle": "천막의 자두가르",
+      "searchTerms": [
+        "천막의 자두가르"
+      ],
+      "exactOnly": true,
+      "native": "天幕のジャードゥーガル",
+      "romaji": "Tenmaku no Jaadugar",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFQyVCMiU5QyVFQiVBNyU4OSVFQyU5RCU5OCUyMCVFQyU5RSU5MCVFQiU5MSU5MCVFQSVCMCU4MCVFQiVBNSVCNA"
+    },
+    {
+      "id": 204466,
+      "title": "소녀 괴수 캐러멜리제",
+      "baseTitle": "소녀 괴수 캐러멜리제",
+      "searchTerms": [
+        "소녀 괴수 캐러멜리제"
+      ],
+      "exactOnly": true,
+      "native": "乙女怪獣キャラメリゼ",
+      "romaji": "Otome Kaijuu Caraméliser",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFQyU4NiU4QyVFQiU4NSU4MCUyMCVFQSVCNCVCNCVFQyU4OCU5OCUyMCVFQyVCQSU5MCVFQiU5RiVBQyVFQiVBOSU5QyVFQiVBNiVBQyVFQyVBMCU5Qw"
+    },
+    {
+      "id": 184356,
+      "title": "도굴왕",
+      "baseTitle": "도굴왕",
+      "searchTerms": [
+        "도굴왕"
+      ],
+      "exactOnly": true,
+      "native": "도굴왕",
+      "romaji": "Dogul Wang",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFQiU4RiU4NCVFQSVCNSVCNCVFQyU5OSU5NQ"
+    },
+    {
+      "id": 128757,
+      "title": "대전 감사합니다 ~숙녀는 격투 게임을 안 해요~",
+      "baseTitle": "대전 감사합니다",
+      "searchTerms": [
+        "대전 감사합니다 ~숙녀는 격투 게임을 안 해요~",
+        "대전 감사합니다"
+      ],
+      "exactOnly": true,
+      "native": "対ありでした。 ～お嬢さまは格闘ゲームなんてしない～",
+      "romaji": "Tai-Ari deshita.: Ojou-sama wa Kakutou Game nante Shinai",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFQiU4QyU4MCVFQyVBMCU4NCUyMCVFQSVCMCU5MCVFQyU4MiVBQyVFRCU5NSVBOSVFQiU4QiU4OCVFQiU4QiVBNCUyMH4lRUMlODglOTklRUIlODUlODAlRUIlOEElOTQlMjAlRUElQjIlQTklRUQlODglQUMlMjAlRUElQjIlOEMlRUMlOUUlODQlRUMlOUQlODQlMjAlRUMlOTUlODglMjAlRUQlOTUlQjQlRUMlOUElOTR+"
+    },
+    {
+      "id": 199066,
+      "title": "하나오리 양은 전생해서도 싸움이 하고 싶어",
+      "baseTitle": "하나오리 양은 전생해서도 싸움이 하고 싶어",
+      "searchTerms": [
+        "하나오리 양은 전생해서도 싸움이 하고 싶어"
+      ],
+      "exactOnly": true,
+      "native": "花織さんは転生しても喧嘩がしたい",
+      "romaji": "Hanaori-san wa Tensei Shite mo Kenka ga Shitai",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFRCU5NSU5OCVFQiU4MiU5OCVFQyU5OCVBNCVFQiVBNiVBQyUyMCVFQyU5NiU5MSVFQyU5RCU4MCUyMCVFQyVBMCU4NCVFQyU4MyU5RCVFRCU5NSVCNCVFQyU4NCU5QyVFQiU4RiU4NCUyMCVFQyU4QiVCOCVFQyU5QiU4MCVFQyU5RCVCNCUyMCVFRCU5NSU5OCVFQSVCMyVBMCUyMCVFQyU4QiVCNiVFQyU5NiVCNA"
+    },
+    {
+      "id": 206521,
+      "title": "월드 이즈 댄싱",
+      "baseTitle": "월드 이즈 댄싱",
+      "searchTerms": [
+        "월드 이즈 댄싱"
+      ],
+      "exactOnly": true,
+      "native": "ワールド イズ ダンシング",
+      "romaji": "World Is Dancing",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFQyU5QiU5NCVFQiU5MyU5QyUyMCVFQyU5RCVCNCVFQyVBNiU4OCUyMCVFQiU4QyU4NCVFQyU4QiVCMQ"
+    },
+    {
+      "id": 207674,
+      "title": "뒤에 있는 카무이 씨",
+      "baseTitle": "뒤에 있는 카무이 씨",
+      "searchTerms": [
+        "뒤에 있는 카무이 씨"
+      ],
+      "exactOnly": true,
+      "native": "うしろの正面カムイさん",
+      "romaji": "Ushiro no Shoumen Kamui-san",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFQiU5MiVBNCVFQyU5NyU5MCUyMCVFQyU5RSU4OCVFQiU4QSU5NCUyMCVFQyVCOSVCNCVFQiVBQyVCNCVFQyU5RCVCNCUyMCVFQyU5NCVBOA"
+    },
+    {
+      "id": 203880,
+      "title": "레이와의 다라 씨",
+      "baseTitle": "레이와의 다라 씨",
+      "searchTerms": [
+        "레이와의 다라 씨"
+      ],
+      "exactOnly": true,
+      "native": "令和のダラさん",
+      "romaji": "Reiwa no Dara-san",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFQiVBMCU4OCVFQyU5RCVCNCVFQyU5OSU4MCVFQyU5RCU5OCUyMCVFQiU4QiVBNCVFQiU5RCVCQyUyMCVFQyU5NCVBOA"
+    },
+    {
+      "id": 203490,
+      "title": "우리 남동생들이 죄송합니다",
+      "baseTitle": "우리 남동생들이 죄송합니다",
+      "searchTerms": [
+        "우리 남동생들이 죄송합니다"
+      ],
+      "exactOnly": true,
+      "native": "うちの弟どもがすみません",
+      "romaji": "Uchi no Otouto-domo ga Sumimasen",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFQyU5QSVCMCVFQiVBNiVBQyUyMCVFQiU4MiVBOCVFQiU4RiU5OSVFQyU4MyU5RCVFQiU5MyVBNCVFQyU5RCVCNCUyMCVFQyVBMyU4NCVFQyU4NiVBMSVFRCU5NSVBOSVFQiU4QiU4OCVFQiU4QiVBNA"
+    },
+    {
+      "id": 188525,
+      "title": "이거 그리고 죽어",
+      "baseTitle": "이거 그리고 죽어",
+      "searchTerms": [
+        "이거 그리고 죽어"
+      ],
+      "exactOnly": true,
+      "native": "これ描いて死ね",
+      "romaji": "Kore Kaite Shine",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFQyU5RCVCNCVFQSVCMSVCMCUyMCVFQSVCNyVCOCVFQiVBNiVBQyVFQSVCMyVBMCUyMCVFQyVBMyVCRCVFQyU5NiVCNA"
+    },
+    {
+      "id": 208225,
+      "title": "「널 사랑할 생각은 없어」라던 차기 공작님이 어째선지 제게 푹 빠졌어요",
+      "baseTitle": "「널 사랑할 생각은 없어」라던 차기 공작님이 어째선지 제게 푹 빠졌어요",
+      "searchTerms": [
+        "「널 사랑할 생각은 없어」라던 차기 공작님이 어째선지 제게 푹 빠졌어요"
+      ],
+      "exactOnly": true,
+      "native": "「きみを愛する気はない」と言った次期公爵様がなぜか溺愛してきます",
+      "romaji": "\"Kimi wo Aisuru Ki wa nai\" to Itta Jiki Koushaku-sama ga Naze ka Dekiai Shitekimasu",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFMyU4MCU4QyVFQiU4NCU5MCUyMCVFQyU4MiVBQyVFQiU5RSU5MSVFRCU5NSVBMCUyMCVFQyU4MyU5RCVFQSVCMCU4MSVFQyU5RCU4MCUyMCVFQyU5NyU4NiVFQyU5NiVCNCVFMyU4MCU4RCVFQiU5RCVCQyVFQiU4RCU5OCUyMCVFQyVCMCVBOCVFQSVCOCVCMCUyMCVFQSVCMyVCNSVFQyU5RSU5MSVFQiU4QiU5OCVFQyU5RCVCNCUyMCVFQyU5NiVCNCVFQyVBNyVCOCVFQyU4NCVBMCVFQyVBNyU4MCUyMCVFQyVBMCU5QyVFQSVCMiU4QyUyMCVFRCU5MSVCOSUyMCVFQiVCOSVBMCVFQyVBMSU4QyVFQyU5NiVCNCVFQyU5QSU5NA"
+    },
+    {
+      "id": 196356,
+      "title": "구박하지 않는 계모와 언니들",
+      "baseTitle": "구박하지 않는 계모와 언니들",
+      "searchTerms": [
+        "구박하지 않는 계모와 언니들"
+      ],
+      "exactOnly": true,
+      "native": "いびってこない義母と義姉",
+      "romaji": "Ibitte Konai Gibo to Gishi",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFQSVCNSVBQyVFQiVCMCU5NSVFRCU5NSU5OCVFQyVBNyU4MCUyMCVFQyU5NSU4QSVFQiU4QSU5NCUyMCVFQSVCMyU4NCVFQiVBQSVBOCVFQyU5OSU4MCUyMCVFQyU5NiVCOCVFQiU4QiU4OCVFQiU5MyVBNA"
+    },
+    {
+      "id": 204060,
+      "title": "철냄비 짱!",
+      "baseTitle": "철냄비 짱!",
+      "searchTerms": [
+        "철냄비 짱!"
+      ],
+      "exactOnly": true,
+      "native": "鉄鍋のジャン！",
+      "romaji": "Tetsunabe no Jan!",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFQyVCMiVBMCVFQiU4MyU4NCVFQiVCOSU4NCUyMCVFQyVBNyVCMSE"
+    },
+    {
+      "id": 207809,
+      "title": "하늘은 붉은 강가",
+      "baseTitle": "하늘은 붉은 강가",
+      "searchTerms": [
+        "하늘은 붉은 강가"
+      ],
+      "exactOnly": true,
+      "native": "天は赤い河のほとり",
+      "romaji": "Sora wa Akai Kawa no Hotori",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFRCU5NSU5OCVFQiU4QSU5OCVFQyU5RCU4MCUyMCVFQiVCNiU4OSVFQyU5RCU4MCUyMCVFQSVCMCU5NSVFQSVCMCU4MA"
+    },
+    {
+      "id": 209669,
+      "title": "아름다운 그대에게",
+      "baseTitle": "아름다운 그대에게",
+      "searchTerms": [
+        "아름다운 그대에게"
+      ],
+      "exactOnly": true,
+      "native": "花ざかりの君たちへ 第2期",
+      "romaji": "Hanazakari no Kimitachi e 2nd Season",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFQyU5NSU4NCVFQiVBNiU4NCVFQiU4QiVBNCVFQyU5QSVCNCUyMCVFQSVCNyVCOCVFQiU4QyU4MCVFQyU5NyU5MCVFQSVCMiU4Qw"
+    },
+    {
+      "id": 206249,
+      "title": "이와모토 선배의 추천",
+      "baseTitle": "이와모토 선배의 추천",
+      "searchTerms": [
+        "이와모토 선배의 추천"
+      ],
+      "exactOnly": true,
+      "native": "岩元先輩ノ推薦",
+      "romaji": "Iwamoto-senpai no Suisen",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFQyU5RCVCNCVFQyU5OSU4MCVFQiVBQSVBOCVFRCU4NiVBMCUyMCVFQyU4NCVBMCVFQiVCMCVCMCVFQyU5RCU5OCUyMCVFQyVCNiU5NCVFQyVCMiU5Qw"
+    },
+    {
+      "id": 200230,
+      "title": "렛츠고 괴기조",
+      "baseTitle": "렛츠고 괴기조",
+      "searchTerms": [
+        "렛츠고 괴기조"
+      ],
+      "exactOnly": true,
+      "native": "レッツゴー怪奇組",
+      "romaji": "Let's Go Kaikigumi",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFQiVBMCU5QiVFQyVCOCVBMCVFQSVCMyVBMCUyMCVFQSVCNCVCNCVFQSVCOCVCMCVFQyVBMSVCMA"
+    },
+    {
+      "id": 205068,
+      "title": "원룸 조교님",
+      "baseTitle": "원룸 조교님",
+      "searchTerms": [
+        "원룸 조교님"
+      ],
+      "exactOnly": true,
+      "native": "원룸 조교님",
+      "romaji": "Wollum Jogyonim",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFQyU5QiU5MCVFQiVBMyVCOCUyMCVFQyVBMSVCMCVFQSVCNSU5MCVFQiU4QiU5OA"
+    },
+    {
+      "id": 213666,
+      "title": "퍼펙트 어딕션",
+      "baseTitle": "퍼펙트 어딕션",
+      "searchTerms": [
+        "퍼펙트 어딕션"
+      ],
+      "exactOnly": true,
+      "native": "パーフェクトアディクション",
+      "romaji": "Perfect Addiction",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFRCU4RCVCQyVFRCU4RSU5OSVFRCU4QSVCOCUyMCVFQyU5NiVCNCVFQiU5NCU5NSVFQyU4NSU5OA"
+    },
+    {
+      "id": 207254,
+      "title": "썬더 3",
+      "baseTitle": "썬더 3",
+      "searchTerms": [
+        "썬더 3"
+      ],
+      "exactOnly": true,
+      "native": "サンダー３",
+      "romaji": "Thunder 3",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFQyU4RCVBQyVFQiU4RCU5NCUyMDM"
+    },
+    {
+      "id": 195833,
+      "title": "피구여왕 단코",
+      "baseTitle": "피구여왕 단코",
+      "searchTerms": [
+        "피구여왕 단코"
+      ],
+      "exactOnly": true,
+      "native": "炎の闘球女 ドッジ弾子",
+      "romaji": "Honoo no Toukyuujyo Dodge Danko",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFRCU5NCVCQyVFQSVCNSVBQyVFQyU5NyVBQyVFQyU5OSU5NSUyMCVFQiU4QiVBOCVFQyVCRCU5NA"
+    },
+    {
+      "id": 214703,
+      "title": "ごーすと・みーつ・ぎゃる！",
+      "baseTitle": "ごーすと・みーつ・ぎゃる！",
+      "searchTerms": [
+        "ごーすと・みーつ・ぎゃる！"
+      ],
+      "exactOnly": true,
+      "native": "ごーすと・みーつ・ぎゃる！",
+      "romaji": "Ghost Meets Gal!",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFMyU4MSU5NCVFMyU4MyVCQyVFMyU4MSU5OSVFMyU4MSVBOCVFMyU4MyVCQiVFMyU4MSVCRiVFMyU4MyVCQyVFMyU4MSVBNCVFMyU4MyVCQiVFMyU4MSU4RSVFMyU4MiU4MyVFMyU4MiU4QiVFRiVCQyU4MQ"
+    },
+    {
+      "id": 208685,
+      "title": "同じゼミの染谷さんがセクシー女優だった話。",
+      "baseTitle": "同じゼミの染谷さんがセクシー女優だった話。",
+      "searchTerms": [
+        "同じゼミの染谷さんがセクシー女優だった話。"
+      ],
+      "exactOnly": true,
+      "native": "同じゼミの染谷さんがセクシー女優だった話。",
+      "romaji": "Onaji Zemi no Someya-san ga Sexy Joyuu Datta Hanashi.",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFNSU5MCU4QyVFMyU4MSU5OCVFMyU4MiVCQyVFMyU4MyU5RiVFMyU4MSVBRSVFNiU5RiU5MyVFOCVCMCVCNyVFMyU4MSU5NSVFMyU4MiU5MyVFMyU4MSU4QyVFMyU4MiVCQiVFMyU4MiVBRiVFMyU4MiVCNyVFMyU4MyVCQyVFNSVBNSVCMyVFNSU4NCVBQSVFMyU4MSVBMCVFMyU4MSVBMyVFMyU4MSU5RiVFOCVBOSVCMSVFMyU4MCU4Mg"
+    },
+    {
+      "id": 166444,
+      "title": "成也萧河",
+      "baseTitle": "成也萧河",
+      "searchTerms": [
+        "成也萧河"
+      ],
+      "exactOnly": true,
+      "native": "成也萧河",
+      "romaji": "Cheng Ye Xiao He",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFNiU4OCU5MCVFNCVCOSU5RiVFOCU5MCVBNyVFNiVCMiVCMw"
+    },
+    {
+      "id": 196223,
+      "title": "사이보그 009 네메시스",
+      "baseTitle": "사이보그 009 네메시스",
+      "searchTerms": [
+        "사이보그 009 네메시스"
+      ],
+      "exactOnly": true,
+      "native": "サイボーグ009 ネメシス",
+      "romaji": "Cyborg 009: Nemesis",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFQyU4MiVBQyVFQyU5RCVCNCVFQiVCMyVCNCVFQSVCNyVCOCUyMDAwOSUyMCVFQiU4NCVBNCVFQiVBOSU5NCVFQyU4QiU5QyVFQyU4QSVBNA"
+    },
+    {
+      "id": 154122,
+      "title": "나노리스트",
+      "baseTitle": "나노리스트",
+      "searchTerms": [
+        "나노리스트"
+      ],
+      "exactOnly": true,
+      "native": "나노리스트",
+      "romaji": "Nano List",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFQiU4MiU5OCVFQiU4NSVCOCVFQiVBNiVBQyVFQyU4QSVBNCVFRCU4QSVCOA"
+    }
+  ]
 }
