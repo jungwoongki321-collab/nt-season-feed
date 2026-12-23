@@ -2,7 +2,7 @@ name: Build Season JSON
 
 on:
   schedule:
-    - cron: '0 3 * * *'
+    - cron: '0 21 * * *' # KST 06:00 매일
   workflow_dispatch:
 
 permissions:
@@ -13,23 +13,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-node@v4
         with:
-          node-version: '20'
-
-      - name: Build season JSON
+          node-version: '22'
+      - name: Run build_season.mjs
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
-          MANATOKI_BASE_URL: ${{ vars.MANATOKI_BASE_URL }}
         run: node scripts/build_season.mjs
-
-      - name: Commit & Push
+      - name: Commit updated feeds
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/season_prev.json docs/season_current.json docs/season_next.json
-          if ! git diff --cached --quiet; then
-            git commit -m "chore: update season json"
+          git add docs/season_*.json
+          if git diff --staged --quiet; then
+            echo "No changes"
+          else
+            git commit -m "chore: update season feeds"
             git push
           fi
