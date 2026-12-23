@@ -2,192 +2,165 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 
 const OUT_DIR = path.resolve('docs');
-await fs.mkdir(OUT_DIR, { recursive: true });
-
 const OVERRIDES_PATH = path.resolve('overrides.json');
-let overrides = {};
-try {
-  overrides = JSON.parse(await fs.readFile(OVERRIDES_PATH, 'utf8'));
-} catch {
-  overrides = {};
+const TMDB_API_KEY = process.env.TMDB_API_KEY || '';
+const BASE_URL = (process.env.MANATOKI_BASE_URL || '').replace(/\/+$/, '');
+
+async function loadOverrides() {
+  try {
+    return JSON.parse(await fs.readFile(OVERRIDES_PATH, 'utf8'));
+  } catch {
+    return {};
+  }
 }
 
-const ANILIST_URL = 'https://graphql.anilist.co';
-const MANATOKI_BASE = (process.env.MANATOKI_BASE_URL || '').trim().replace(/\/+$/, '');
+function normalize(str = '') {
+  return str
+    .toLowerCase()
+    .replace(/\s+/g, '')
+    .replace(/[^\p{L}\p{N}]/gu, '');
+}
 
-const QUERY = `
-query ($season: MediaSeason, $seasonYear: Int, $page: Int) {
-  Page(page: $page, perPage: 50) {
-    pageInfo { hasNextPage }
-    media(
-      type: ANIME
-      season: $season
-      seasonYear: $seasonYear
-      format_in: [TV, TV_SHORT, OVA, ONA, MOVIE]
-      sort: [POPULARITY_DESC]
-    ) {
-      id
-      source
-      format
-      title { romaji english native }
-      coverImage { large extraLarge }
-      staff(perPage: 5, sort: [RELEVANCE]) {
-        edges {
-          role
-          node { name { full native } }
+async function fetchAniListSeason(season, seasonYear) {
+  const query = `
+    query ($season: MediaSeason, $seasonYear: Int) {
+      Page(page: 1, perPage: 50) {
+        media(season: $season, seasonYear: $seasonYear, type: ANIME, source: MANGA, sort: POPULARITY_DESC) {
+          id
+          title {
+            native
+            romaji
+            english
+          }
+          startDate {
+            year
+          }
         }
       }
     }
+  `;
+
+  const res = await fetch('https://graphql.anilist.co', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ query, variables: { season, seasonYear } }),
+  });
+
+  if (!res.ok) throw new Error(`AniList error: ${res.status}`);
+  const json = await res.json();
+  return json?.data?.Page?.media || [];
+}
+
+async function fetchKoreanTitleFromTMDB(nativeTitle, romajiTitle, year) {
+  if (!TMDB_API_KEY) return null;
+
+  const queries = [nativeTitle, romajiTitle].filter(Boolean);
+  for (const q of queries) {
+    const url = new URL('https://api.themoviedb.org/3/search/tv');
+    url.searchParams.set('api_key', TMDB_API_KEY);
+    url.searchParams.set('language', 'ko-KR');
+    url.searchParams.set('query', q);
+    if (year) url.searchParams.set('first_air_date_year', String(year));
+
+    const res = await fetch(url);
+    if (!res.ok) continue;
+    const data = await res.json();
+    const first = data?.results?.[0];
+    if (first?.name) return first.name;
   }
-}
-`;
-
-function compact(str = '') {
-  return String(str)
-    .toLowerCase()
-    .replace(/[\s·•・\-_~～:：!！?？()（）\[\]【】'"“”‘’.,/\\]/g, '');
+  return null;
 }
 
-function stripSeasonNoise(str = '') {
-  return String(str)
-    .replace(/\b(season\s*\d+|part\s*\d+|2nd|3rd|final\s*season)\b/gi, ' ')
-    .replace(/\b(\d+기|제\s*\d+기|극장판|총집편|완결편|특별편)\b/g, ' ')
-    .replace(/~[^~]*~/g, ' ')
-    .replace(/\s+/g, ' ')
-    .trim();
-}
+async function searchManatokiPath(koTitle) {
+  if (!BASE_URL || !koTitle) return null;
 
-function pickAuthor(media) {
-  const edges = media?.staff?.edges || [];
-  const hit = edges.find(e => /story|art|original creator/i.test(e?.role || ''));
-  return hit?.node?.name?.native || hit?.node?.name?.full || edges[0]?.node?.name?.full || '';
-}
+  const clean = koTitle.replace(/\s*\([^)]*\)\s*/g, '').replace(/\d+기.*$/, '').trim();
+  const shortPrefix = clean.split(/[:\-]/)[0].trim();
+  const candidates = [...new Set([clean, shortPrefix].filter(Boolean))];
 
-async function fetchSeasonManga(season, seasonYear, badge) {
-  const items = [];
-  let page = 1;
-  let hasNext = true;
-
-  while (hasNext && page <= 3) {
-    const res = await fetch(ANILIST_URL, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify({ query: QUERY, variables: { season, seasonYear, page } }),
+  for (const q of candidates) {
+    const searchUrl = `${BASE_URL}/comic?stx=${encodeURIComponent(q)}`;
+    const res = await fetch(searchUrl, {
+      headers: {
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36',
+      },
     });
-    if (!res.ok) throw new Error(`AniList HTTP ${res.status}`);
-    const json = await res.json();
-    const pageData = json?.data?.Page;
-    if (!pageData) break;
+    if (!res.ok) continue;
+    const html = await res.text();
 
-    for (const m of pageData.media || []) {
-      if (m.source !== 'MANGA') continue;
-      const nativeTitle = m.title?.native || '';
-      const engTitle = m.title?.english || '';
-      const romajiTitle = m.title?.romaji || '';
-      const cleanNative = stripSeasonNoise(nativeTitle);
-      const author = pickAuthor(m);
-
-      const overridePath =
-        overrides[nativeTitle] ||
-        overrides[cleanNative] ||
-        overrides[romajiTitle] ||
-        overrides[engTitle] ||
-        '';
-
-      let matchedPath = '';
-      if (typeof overridePath === 'string' && overridePath.startsWith('/manhwa/')) {
-        matchedPath = overridePath;
-      } else if (MANATOKI_BASE) {
-        matchedPath = await searchManatokiPath({ cleanNative, romajiTitle, engTitle, author });
+    const regex = /href="[^"]*?(\/(?:manhwa|comic)\/\d+)[^"]*"[^>]*>([\s\S]*?)<\/a>/gi;
+    const targetNorm = normalize(q);
+    let m;
+    while ((m = regex.exec(html)) !== null) {
+      const hrefPath = m[1];
+      const text = m[2].replace(/<[^>]+>/g, '').trim();
+      if (!text) continue;
+      const textNorm = normalize(text);
+      if (textNorm && (textNorm.includes(targetNorm) || targetNorm.includes(textNorm))) {
+        return hrefPath;
       }
-console.log(`[${season} ${seasonYear}] manga=${cleanNative || romajiTitle} match=${matchedPath || 'NONE'}`);
-      if (!matchedPath) continue;
-
-      items.push({
-        title: cleanNative || romajiTitle || engTitle,
-        altTitles: [nativeTitle, romajiTitle, engTitle].filter(Boolean),
-        sourceType: 'manga',
-        author,
-        badge,
-        coverUrl: m.coverImage?.extraLarge || m.coverImage?.large || '',
-        matched: true,
-        path: matchedPath,
-      });
     }
+  }
+  return null;
+}
 
-    hasNext = Boolean(pageData.pageInfo?.hasNextPage);
-    page += 1;
+async function buildSeason(season, seasonYear, label, overrides) {
+  const mediaList = await fetchAniListSeason(season, seasonYear);
+  const items = [];
+
+  for (const m of mediaList) {
+    const native = m.title?.native || '';
+    const romaji = m.title?.romaji || '';
+    const year = m.startDate?.year || seasonYear;
+
+    const koTitle = (await fetchKoreanTitleFromTMDB(native, romaji, year)) || '';
+    const overridePath = overrides[koTitle] || overrides[native] || overrides[romaji] || null;
+    const matchedPath = overridePath || (await searchManatokiPath(koTitle));
+
+    console.log(`[${season} ${seasonYear}] ko=${koTitle || 'NONE'} | native=${native} -> ${matchedPath || 'SKIP'}`);
+
+    if (!matchedPath) continue;
+
+    items.push({
+      id: m.id,
+      title: koTitle || native || romaji,
+      native,
+      romaji,
+      label,
+      matched: true,
+      path: matchedPath,
+    });
   }
 
   return items;
 }
 
-async function searchManatokiPath({ cleanNative, romajiTitle, engTitle, author }) {
-  const queries = [
-    cleanNative,
-    cleanNative.slice(0, 4),
-    author,
-    engTitle,
-    romajiTitle,
-  ]
-    .map(q => (q || '').trim())
-    .filter(q => q.length >= 2);
+async function main() {
+  await fs.mkdir(OUT_DIR, { recursive: true });
+  const overrides = await loadOverrides();
+  const now = new Date().toISOString();
 
-  const uniqueQueries = [...new Set(queries)];
-  const targets = [cleanNative, romajiTitle, engTitle].map(compact).filter(Boolean);
+  const prevItems = await buildSeason('SUMMER', 2026, '26년 3분기', overrides);
+  const currentItems = await buildSeason('FALL', 2026, '26년 4분기', overrides);
+  const nextItems = await buildSeason('WINTER', 2027, '27년 1분기', overrides);
 
-  for (const q of uniqueQueries) {
-    try {
-      const url = `${MANATOKI_BASE}/comic?stx=${encodeURIComponent(q)}`;
-      const res = await fetch(url, {
-        headers: { 'User-Agent': 'Mozilla/5.0', Accept: 'text/html' },
-      });
-      if (!res.ok) continue;
-      const html = await res.text();
-      const regex = /href="([^"]*\/comic\/\d+[^"]*)"[^>]*>([\s\S]*?)<\/a>/gi;
-      let match;
-      let best = { path: '', score: 0 };
+  await fs.writeFile(
+    path.join(OUT_DIR, 'season_prev.json'),
+    JSON.stringify({ season: '2026Q3', updatedAt: now, items: prevItems }, null, 2)
+  );
+  await fs.writeFile(
+    path.join(OUT_DIR, 'season_current.json'),
+    JSON.stringify({ season: '2026Q4', updatedAt: now, items: currentItems }, null, 2)
+  );
+  await fs.writeFile(
+    path.join(OUT_DIR, 'season_next.json'),
+    JSON.stringify({ season: '2027Q1', updatedAt: now, items: nextItems }, null, 2)
+  );
 
-      while ((match = regex.exec(html)) !== null) {
-        const href = match[1];
-        const text = match[2].replace(/<[^>]+>/g, ' ').trim();
-        const cText = compact(text);
-        let score = 0;
-        for (const t of targets) {
-          if (!t) continue;
-          if (cText === t) score = Math.max(score, 100);
-          else if (cText.includes(t) || t.includes(cText)) score = Math.max(score, 75);
-        }
-        if (author && compact(html.slice(Math.max(0, match.index - 200), match.index + 300)).includes(compact(author))) {
-          score += 20;
-        }
-        if (score > best.score) {
-          const parsedPath = new URL(href, MANATOKI_BASE).pathname;
-          if (/^\/(comic|manhwa)\/\d+/.test(parsedPath)) {
-            best = { path: parsedPath, score };
-          }
-        }
-      }
-
-      if (best.score >= 75 && best.path) return best.path;
-    } catch {
-      // 다음 쿼리로 진행
-    }
-  }
-  return '';
+  console.log(`Done. prev=${prevItems.length}, current=${currentItems.length}, next=${nextItems.length}`);
 }
 
-const now = new Date().toISOString();
-const currentItems = await fetchSeasonManga('FALL', 2026, '26년 4분기');
-const nextItems = await fetchSeasonManga('WINTER', 2027, '27년 1분기');
-
-await fs.writeFile(
-  path.join(OUT_DIR, 'season_current.json'),
-  JSON.stringify({ season: '2026Q4', updatedAt: now, items: currentItems }, null, 2)
-);
-await fs.writeFile(
-  path.join(OUT_DIR, 'season_next.json'),
-  JSON.stringify({ season: '2027Q1', updatedAt: now, items: nextItems }, null, 2)
-);
-
-console.log(`Done. current=${currentItems.length}, next=${nextItems.length}`);
+main().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});
