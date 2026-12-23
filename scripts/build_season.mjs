@@ -121,18 +121,6 @@ async function fetchAniListSeason(season, seasonYear) {
           startDate {
             year
           }
-          relations {
-            edges {
-              relationType
-              node {
-                type
-                coverImage {
-                  extraLarge
-                  large
-                }
-              }
-            }
-          }
         }
       }
     }
@@ -190,14 +178,6 @@ async function buildSeason(season, seasonYear, label, overrides) {
     const native = m.title?.native || '';
     const romaji = m.title?.romaji || '';
     const year = m.startDate?.year || seasonYear;
-
-    const sourceMangaEdge = (m.relations?.edges || []).find(
-      (e) => e.relationType === 'SOURCE' && e.node?.type === 'MANGA'
-    );
-    const mangaCover =
-      sourceMangaEdge?.node?.coverImage?.extraLarge ||
-      sourceMangaEdge?.node?.coverImage?.large ||
-      '';
     const animeCover = m.coverImage?.extraLarge || m.coverImage?.large || '';
 
     const tmdb = await fetchKoreanMetaFromTMDB(native, romaji, year);
@@ -216,7 +196,6 @@ async function buildSeason(season, seasonYear, label, overrides) {
 
     const coverUrl =
       (typeof ov === 'object' && ov?.coverUrl) ||
-      mangaCover ||
       tmdb.posterUrl ||
       animeCover ||
       '';
