@@ -6,6 +6,49 @@ const OVERRIDES_PATH = path.resolve('overrides.json');
 const TMDB_API_KEY = process.env.TMDB_API_KEY || '';
 const BASE_URL = (process.env.MANATOKI_BASE_URL || 'https://newtoki1.org').replace(/\/+$/, '');
 
+const SEASONS = [
+  { season: 'WINTER', labelSuffix: '1분기', codeSuffix: 'Q1' }, // 1~3월
+  { season: 'SPRING', labelSuffix: '2분기', codeSuffix: 'Q2' }, // 4~6월
+  { season: 'SUMMER', labelSuffix: '3분기', codeSuffix: 'Q3' }, // 7~9월
+  { season: 'FALL',   labelSuffix: '4분기', codeSuffix: 'Q4' }, // 10~12월
+];
+
+function getKstYearMonth() {
+  const parts = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Asia/Seoul',
+    year: 'numeric',
+    month: '2-digit',
+  }).formatToParts(new Date());
+  const year = Number(parts.find((p) => p.type === 'year')?.value);
+  const month = Number(parts.find((p) => p.type === 'month')?.value);
+  return { year, month };
+}
+
+function getSeasonTriplet() {
+  const { year, month } = getKstYearMonth();
+  const curIdx = Math.floor((month - 1) / 3);
+
+  const shift = (delta) => {
+    const total = year * 4 + curIdx + delta;
+    const y = Math.floor(total / 4);
+    const idx = ((total % 4) + 4) % 4;
+    const s = SEASONS[idx];
+    const yy = String(y).slice(-2);
+    return {
+      season: s.season,
+      year: y,
+      label: `${yy}년 ${s.labelSuffix}`,
+      code: `${y}${s.codeSuffix}`,
+    };
+  };
+
+  return {
+    prev: shift(-1),
+    current: shift(0),
+    next: shift(1),
+  };
+}
+
 async function loadOverrides() {
   try {
     return JSON.parse(await fs.readFile(OVERRIDES_PATH, 'utf8'));
@@ -22,14 +65,10 @@ function stripSeriesSuffixes(title = '') {
   return title
     .replace(/\s*\([^)]*\)\s*/g, ' ')
     .replace(/\s*\[[^\]]*\]\s*/g, ' ')
-    // "시즌 2", "Season 2", "2nd Season", "Part 3"
     .replace(/\s*(?:시즌|season)\s*\d+.*$/i, '')
     .replace(/\s*\d+(?:st|nd|rd|th)\s*(?:season|stage|cour|part).*$/i, '')
-    // "2기", "제2기", "제 2기", "2쿨", "2부", "2기 완결"
     .replace(/\s*(?:제\s*)?\d+\s*(?:기|쿨|부)(?:\s*(?:전편|후편|완결|최종장|최종화))?$/i, '')
-    // 로마숫자/서수 꼬리표 ("Ⅱ", "Ⅲ")
     .replace(/\s*[ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ]+\s*$/u, '')
-    // 극장판/외전 수식어
     .replace(/\s*(?:극장판|총집편|외전|스핀오프|미니\s*애니).*$/i, '')
     .replace(/\s+/g, ' ')
     .trim();
@@ -43,15 +82,12 @@ function buildSearchTerms(koTitle, extraAliases = []) {
   };
 
   push(koTitle);
-
   const stripped = stripSeriesSuffixes(koTitle);
   push(stripped);
 
-  // 부제 제거 ("체인소맨: 레제편" -> "체인소맨")
   const beforeSub = stripped.split(/[:：\-~～|／/]/)[0].trim();
   push(beforeSub);
 
-  // overrides.json 에 등록된 수동 별칭 (예: "전기톱맨", "체인소 맨")
   if (Array.isArray(extraAliases)) {
     for (const a of extraAliases) push(a);
   } else if (typeof extraAliases === 'string') {
@@ -62,7 +98,7 @@ function buildSearchTerms(koTitle, extraAliases = []) {
 }
 
 function toBase64SearchUrl(query) {
-  const raw = `stx=${encodeURIComponent(query)}`;
+  const raw = `kind=manhwa&stx=${encodeURIComponent(query)}`;
   const b64 = Buffer.from(raw, 'utf8').toString('base64').replace(/=+$/, '');
   return `${BASE_URL}/manhwa/__q/${b64}`;
 }
@@ -150,7 +186,6 @@ async function buildSeason(season, seasonYear, label, overrides) {
     const ovTitle = typeof ov === 'object' && ov?.title ? ov.title : '';
     const koTitle = (ovTitle || tmdb.title || '').trim();
 
-    // 한국어(한글) 제목이 없는 항목은 제외
     if (!hasKorean(koTitle)) continue;
 
     const directPath = typeof ov === 'string' ? ov : ov?.path || null;
@@ -186,10 +221,11 @@ async function main() {
   await fs.mkdir(OUT_DIR, { recursive: true });
   const overrides = await loadOverrides();
   const now = new Date().toISOString();
+  const { prev, current, next } = getSeasonTriplet();
 
-  const prevItems = await buildSeason('SUMMER', 2026, '26년 3분기', overrides);
-  const currentItems = await buildSeason('FALL', 2026, '26년 4분기', overrides);
-  const nextItems = await buildSeason('WINTER', 2027, '27년 1분기', overrides);
+  const prevItems = await buildSeason(prev.season, prev.year, prev.label, overrides);
+  const currentItems = await buildSeason(current.season, current.year, current.label, overrides);
+  const nextItems = await buildSeason(next.season, next.year, next.label, overrides);
 
   const writeFeed = async (filename, seasonCode, items) => {
     await fs.writeFile(
@@ -198,11 +234,11 @@ async function main() {
     );
   };
 
-  await writeFeed('season_prev.json', '2026Q3', prevItems);
-  await writeFeed('season_current.json', '2026Q4', currentItems);
-  await writeFeed('season_next.json', '2027Q1', nextItems);
+  await writeFeed('season_prev.json', prev.code, prevItems);
+  await writeFeed('season_current.json', current.code, currentItems);
+  await writeFeed('season_next.json', next.code, nextItems);
 
-  console.log(`Done. prev=${prevItems.length}, current=${currentItems.length}, next=${nextItems.length}`);
+  console.log(`Done (${current.code}). prev=${prevItems.length}, current=${currentItems.length}, next=${nextItems.length}`);
 }
 
 main().catch((err) => {
