@@ -1,9 +1,9 @@
 name: Build Season JSON
 
 on:
-  workflow_dispatch:
   schedule:
-    - cron: '0 18 * * *' # 매일 03:00 KST
+    - cron: '0 3 * * *'
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -13,14 +13,23 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - run: node scripts/build_season.mjs
-      - name: Commit generated JSON
+
+      - name: Build season JSON
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+          MANATOKI_BASE_URL: ${{ vars.MANATOKI_BASE_URL }}
+        run: node scripts/build_season.mjs
+
+      - name: Commit & Push
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add docs/season_current.json docs/season_next.json
-          git diff --cached --quiet || git commit -m "chore: update season json"
-          git push
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/season_prev.json docs/season_current.json docs/season_next.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update season json"
+            git push
+          fi
