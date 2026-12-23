@@ -1,11 +1,12 @@
 {
   "season": "2026Q4",
-  "updatedAt": "2026-12-23T02:09:25.829Z",
+  "updatedAt": "2026-12-23T02:23:51.696Z",
   "items": [
     {
       "id": 212888,
       "title": "템빨 ~아이템의 힘~",
       "baseTitle": "템빨",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/lhNzw6Cvzo501TByBzFjHPgaH0d.jpg",
       "searchTerms": [
         "템빨 ~아이템의 힘~",
         "템빨"
@@ -21,6 +22,7 @@
       "id": 205909,
       "title": "반딧불이의 혼례",
       "baseTitle": "반딧불이의 혼례",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/7U1lWgCkYyvUTFYcinsuhkOxEc9.jpg",
       "searchTerms": [
         "반딧불이의 혼례"
       ],
@@ -35,6 +37,7 @@
       "id": 191656,
       "title": "학생회에도 구멍은 있다!",
       "baseTitle": "학생회에도 구멍은 있다!",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/3y1N6pPCOsJSSKIaufWpc598QBT.jpg",
       "searchTerms": [
         "학생회에도 구멍은 있다!"
       ],
@@ -49,6 +52,7 @@
       "id": 207329,
       "title": "추방당한 치트 부여 마술사는 자유로운 세컨드 라이프를 구가한다. ~나는 무기만이 아니라 모든 것에 『강화 포인트』를 부여할 수 있고, 내 마음대로 효과를 해제할 수 있는데, 남은 사람들 괜찮겠어?~",
       "baseTitle": "추방당한 치트 부여 마술사는 자유로운 세컨드 라이프를 구가한다.",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/lEUUMZ8zylAPP797UMugdYjuxRP.jpg",
       "searchTerms": [
         "추방당한 치트 부여 마술사는 자유로운 세컨드 라이프를 구가한다. ~나는 무기만이 아니라 모든 것에 『강화 포인트』를 부여할 수 있고, 내 마음대로 효과를 해제할 수 있는데, 남은 사람들 괜찮겠어?~",
         "추방당한 치트 부여 마술사는 자유로운 세컨드 라이프를 구가한다."
@@ -64,6 +68,7 @@
       "id": 213457,
       "title": "풀 나이트",
       "baseTitle": "풀 나이트",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/cqskEfsvnA99L6CyykBNAmcbKaY.jpg",
       "searchTerms": [
         "풀 나이트"
       ],
@@ -78,6 +83,7 @@
       "id": 213805,
       "title": "얼음 성벽",
       "baseTitle": "얼음 성벽",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/etwhO95JBwMJuA0bwrp4KIWFOTC.jpg",
       "searchTerms": [
         "얼음 성벽"
       ],
@@ -92,6 +98,7 @@
       "id": 208025,
       "title": "다크서머너와 썸을 탔다",
       "baseTitle": "다크서머너와 썸을 탔다",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/c9Fe03wMgDxY88RpKLTeG20OSGW.jpg",
       "searchTerms": [
         "다크서머너와 썸을 탔다"
       ],
@@ -106,6 +113,7 @@
       "id": 202250,
       "title": "빌려준 마력은 【리볼빙】으로 강제징수",
       "baseTitle": "빌려준 마력은 【리볼빙】으로 강제징수",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/3IxYsKJGSlxy6GDnFBIx7UJc5nP.jpg",
       "searchTerms": [
         "빌려준 마력은 【리볼빙】으로 강제징수"
       ],
@@ -120,6 +128,7 @@
       "id": 209219,
       "title": "전생 고블린인데 질문 있어?",
       "baseTitle": "전생 고블린인데 질문 있어?",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/5uH40zb9kyDSvDwCdUApK0vDY1S.jpg",
       "searchTerms": [
         "전생 고블린인데 질문 있어?"
       ],
@@ -134,6 +143,7 @@
       "id": 204011,
       "title": "PSYREN -사이렌-",
       "baseTitle": "PSYREN",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/EQNjH4oeCm9pD58fi2s4WZyjgA.jpg",
       "searchTerms": [
         "PSYREN -사이렌-",
         "PSYREN"
@@ -149,6 +159,7 @@
       "id": 206401,
       "title": "FX 전사 쿠루미",
       "baseTitle": "FX 전사 쿠루미",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/2zGX52rRRun0338xoJrDU0maErk.jpg",
       "searchTerms": [
         "FX 전사 쿠루미"
       ],
@@ -163,6 +174,7 @@
       "id": 195571,
       "title": "주홍색 가면",
       "baseTitle": "주홍색 가면",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/uJ0dDggnfh12fpEG5fG6SIAYObK.jpg",
       "searchTerms": [
         "주홍색 가면"
       ],
@@ -177,6 +189,7 @@
       "id": 211877,
       "title": "여친의 친구",
       "baseTitle": "여친의 친구",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/saOqlHkybF06dYdFycUTROZI75o.jpg",
       "searchTerms": [
         "여친의 친구"
       ],
@@ -191,6 +204,7 @@
       "id": 199007,
       "title": "#좀비를 찾습니다",
       "baseTitle": "#좀비를 찾습니다",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/l3t6SMlnRzJ9fHSlBAw9vMpws6h.jpg",
       "searchTerms": [
         "#좀비를 찾습니다"
       ],
@@ -205,6 +219,7 @@
       "id": 178868,
       "title": "마법기사 레이어스",
       "baseTitle": "마법기사 레이어스",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/92eTKEQR2aSGEXKqGLiVHpdNsUm.jpg",
       "searchTerms": [
         "마법기사 레이어스"
       ],
@@ -219,6 +234,7 @@
       "id": 209499,
       "title": "TANK CHAIR -전차 의자-",
       "baseTitle": "TANK CHAIR",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/xNdvjN3BwdaNdddrPjNlA1CEhHK.jpg",
       "searchTerms": [
         "TANK CHAIR -전차 의자-",
         "TANK CHAIR"
@@ -234,6 +250,7 @@
       "id": 206774,
       "title": "마우스 커서로 현실을 조작할 수 있게 됐으니, 여자를 잔뜩 클릭하겠습니다",
       "baseTitle": "마우스 커서로 현실을 조작할 수 있게 됐으니, 여자를 잔뜩 클릭하겠습니다",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/2jq1jDGlv0k7icIfDrt17uZerEx.jpg",
       "searchTerms": [
         "마우스 커서로 현실을 조작할 수 있게 됐으니, 여자를 잔뜩 클릭하겠습니다"
       ],
@@ -248,6 +265,7 @@
       "id": 212799,
       "title": "마로니에 왕국의 7인의 기사",
       "baseTitle": "마로니에 왕국의 7인의 기사",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/lAZiG9J85MlQByP8TqpWTzwp1M5.jpg",
       "searchTerms": [
         "마로니에 왕국의 7인의 기사"
       ],
@@ -262,6 +280,7 @@
       "id": 200294,
       "title": "초능력 순경! 쵸죠 선배",
       "baseTitle": "초능력 순경! 쵸죠 선배",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/nyKhYyqk9f5ttGV0qMTPYLeFkyP.jpg",
       "searchTerms": [
         "초능력 순경! 쵸죠 선배"
       ],
@@ -276,6 +295,7 @@
       "id": 202079,
       "title": "아저씨는 귀여운 것을 좋아해",
       "baseTitle": "아저씨는 귀여운 것을 좋아해",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/e5SBbNvz6Fz0jfOXm8yI0CdPZYe.jpg",
       "searchTerms": [
         "아저씨는 귀여운 것을 좋아해"
       ],
@@ -290,6 +310,7 @@
       "id": 209463,
       "title": "바람의 저편",
       "baseTitle": "바람의 저편",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/rHI61poyqC6GF0HRurV6Hq12K81.jpg",
       "searchTerms": [
         "바람의 저편"
       ],
@@ -304,6 +325,7 @@
       "id": 188034,
       "title": "걸즈 앤 판처 좀 더 러브러브 작전입니다!",
       "baseTitle": "걸즈 앤 판처 좀 더 러브러브 작전입니다!",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/8OqPFD6zktmAqagok3BuCHNojv6.jpg",
       "searchTerms": [
         "걸즈 앤 판처 좀 더 러브러브 작전입니다!"
       ],
@@ -318,6 +340,7 @@
       "id": 216557,
       "title": "개구리 중사 케로로☆",
       "baseTitle": "개구리 중사 케로로☆",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/9ifgbxI7iCw6BhNx1IihJzoYb7c.jpg",
       "searchTerms": [
         "개구리 중사 케로로☆"
       ],
@@ -327,34 +350,6 @@
       "label": "26년 4분기",
       "path": null,
       "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFQSVCMCU5QyVFQSVCNSVBQyVFQiVBNiVBQyUyMCVFQyVBNCU5MSVFQyU4MiVBQyUyMCVFQyVCQyU4MCVFQiVBMSU5QyVFQiVBMSU5QyVFMiU5OCU4Ng"
-    },
-    {
-      "id": 214593,
-      "title": "ゆうさんち！from 遊ハち",
-      "baseTitle": "ゆうさんち！from 遊ハち",
-      "searchTerms": [
-        "ゆうさんち！from 遊ハち"
-      ],
-      "exactOnly": true,
-      "native": "ゆうさんち！from 遊ハち",
-      "romaji": "Yuusanchi! from Yuuhachi",
-      "label": "26년 4분기",
-      "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFMyU4MiU4NiVFMyU4MSU4NiVFMyU4MSU5NSVFMyU4MiU5MyVFMyU4MSVBMSVFRiVCQyU4MWZyb20lMjAlRTklODElOEElRTMlODMlOEYlRTMlODElQTE"
-    },
-    {
-      "id": 218011,
-      "title": "タヌキとキツネ",
-      "baseTitle": "タヌキとキツネ",
-      "searchTerms": [
-        "タヌキとキツネ"
-      ],
-      "exactOnly": true,
-      "native": "タヌキとキツネ",
-      "romaji": "Tanuki to Kitsune (TV)",
-      "label": "26년 4분기",
-      "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/c3R4PSVFMyU4MiVCRiVFMyU4MyU4QyVFMyU4MiVBRCVFMyU4MSVBOCVFMyU4MiVBRCVFMyU4MyU4NCVFMyU4MyU4RA"
     }
   ]
 }
