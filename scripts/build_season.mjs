@@ -79,14 +79,18 @@ async function searchManatokiPath(koTitle) {
   const candidates = [...new Set([clean, shortPrefix].filter(Boolean))];
 
   for (const q of candidates) {
-    const searchUrl = `${BASE_URL}/comic?stx=${encodeURIComponent(q)}`;
+    const rawQuery = `stx=${encodeURIComponent(q)}`;
+    const b64Query = Buffer.from(rawQuery, 'utf8').toString('base64').replace(/=+$/, '');
+    const searchUrl = `${BASE_URL}/manhwa/__q/${b64Query}`;
+
     const res = await fetch(searchUrl, {
       headers: {
         'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36',
       },
     });
-    if (!res.ok) continue;
     const html = await res.text();
+    console.log(`[DEBUG] q=${q} -> status=${res.status}, len=${html.length}`);
+    if (!res.ok) continue;
 
     const regex = /href="[^"]*?(\/(?:manhwa|comic)\/\d+)[^"]*"[^>]*>([\s\S]*?)<\/a>/gi;
     const targetNorm = normalize(q);
