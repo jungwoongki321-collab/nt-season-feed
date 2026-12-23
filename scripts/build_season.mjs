@@ -14,6 +14,10 @@ async function loadOverrides() {
   }
 }
 
+function hasKorean(str = '') {
+  return /[가-힣]/.test(str);
+}
+
 function stripSeriesSuffixes(title = '') {
   return title
     .replace(/\s*\([^)]*\)\s*/g, ' ')
@@ -23,7 +27,7 @@ function stripSeriesSuffixes(title = '') {
     .replace(/\s*\d+(?:st|nd|rd|th)\s*(?:season|stage|cour|part).*$/i, '')
     // "2기", "제2기", "제 2기", "2쿨", "2부", "2기 완결"
     .replace(/\s*(?:제\s*)?\d+\s*(?:기|쿨|부)(?:\s*(?:전편|후편|완결|최종장|최종화))?$/i, '')
-    // 로마숫자/서수 꼬리표 ("Ⅱ", "Ⅲ", "2nd")
+    // 로마숫자/서수 꼬리표 ("Ⅱ", "Ⅲ")
     .replace(/\s*[ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ]+\s*$/u, '')
     // 극장판/외전 수식어
     .replace(/\s*(?:극장판|총집편|외전|스핀오프|미니\s*애니).*$/i, '')
@@ -74,6 +78,10 @@ async function fetchAniListSeason(season, seasonYear) {
             romaji
             english
           }
+          coverImage {
+            extraLarge
+            large
+          }
           startDate {
             year
           }
@@ -93,8 +101,8 @@ async function fetchAniListSeason(season, seasonYear) {
   return json?.data?.Page?.media || [];
 }
 
-async function fetchKoreanTitleFromTMDB(nativeTitle, romajiTitle, year) {
-  if (!TMDB_API_KEY) return null;
+async function fetchKoreanMetaFromTMDB(nativeTitle, romajiTitle, year) {
+  if (!TMDB_API_KEY) return { title: '', posterUrl: '' };
 
   const queries = [nativeTitle, romajiTitle].filter(Boolean);
   for (const q of queries) {
@@ -108,9 +116,14 @@ async function fetchKoreanTitleFromTMDB(nativeTitle, romajiTitle, year) {
     if (!res.ok) continue;
     const data = await res.json();
     const first = data?.results?.[0];
-    if (first?.name) return first.name;
+    if (first?.name) {
+      return {
+        title: first.name,
+        posterUrl: first.poster_path ? `https://image.tmdb.org/t/p/w342${first.poster_path}` : '',
+      };
+    }
   }
-  return null;
+  return { title: '', posterUrl: '' };
 }
 
 function findOverride(overrides, koTitle, native, romaji) {
@@ -129,22 +142,24 @@ async function buildSeason(season, seasonYear, label, overrides) {
     const native = m.title?.native || '';
     const romaji = m.title?.romaji || '';
     const year = m.startDate?.year || seasonYear;
+    const anilistCover = m.coverImage?.extraLarge || m.coverImage?.large || '';
 
-    const koTitle = (await fetchKoreanTitleFromTMDB(native, romaji, year)) || '';
-    if (!koTitle) continue;
+    const tmdb = await fetchKoreanMetaFromTMDB(native, romaji, year);
+    const ov = findOverride(overrides, tmdb.title, native, romaji);
 
-    // overrides.json 예시:
-    // {
-    //   "원피스": { "path": "/manhwa/1234", "aliases": ["원피스"], "exactOnly": true },
-    //   "체인소맨": { "aliases": ["전기톱맨", "체인소 맨"] }
-    // }
-    const ov = findOverride(overrides, koTitle, native, romaji);
+    const ovTitle = typeof ov === 'object' && ov?.title ? ov.title : '';
+    const koTitle = (ovTitle || tmdb.title || '').trim();
+
+    // 한국어(한글) 제목이 없는 항목은 제외
+    if (!hasKorean(koTitle)) continue;
+
     const directPath = typeof ov === 'string' ? ov : ov?.path || null;
     const extraAliases = typeof ov === 'object' && ov?.aliases ? ov.aliases : [];
     const exactOnly = typeof ov === 'object' && typeof ov?.exactOnly === 'boolean'
       ? ov.exactOnly
-      : true; // 기본값: 외전/파생작 오매칭 방지를 위해 정확/접두 위주 매칭
+      : true;
 
+    const coverUrl = (typeof ov === 'object' && ov?.coverUrl) || tmdb.posterUrl || anilistCover || '';
     const baseTitle = stripSeriesSuffixes(koTitle).split(/[:：\-~～|／/]/)[0].trim() || koTitle;
     const searchTerms = buildSearchTerms(koTitle, extraAliases);
     const primaryQuery = searchTerms[0] || koTitle;
@@ -153,6 +168,7 @@ async function buildSeason(season, seasonYear, label, overrides) {
       id: m.id,
       title: koTitle,
       baseTitle,
+      coverUrl,
       searchTerms,
       exactOnly,
       native,
