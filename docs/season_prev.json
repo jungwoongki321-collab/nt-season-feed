@@ -1,6 +1,6 @@
 {
   "season": "2026Q3",
-  "updatedAt": "2026-12-25T21:25:43.894Z",
+  "updatedAt": "2026-12-26T21:22:07.696Z",
   "items": [
     {
       "id": 196187,
@@ -410,21 +410,6 @@
       "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFRCU4RCVCQyVFRCU4RSU5OSVFRCU4QSVCOCUyMCVFQyU5NiVCNCVFQiU5NCU5NSVFQyU4NSU5OA"
     },
     {
-      "id": 207254,
-      "title": "썬더 3",
-      "baseTitle": "썬더 3",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/q23F8cv5ugDh3nLlBr9KoI1xuUm.jpg",
-      "searchTerms": [
-        "썬더 3"
-      ],
-      "exactOnly": true,
-      "native": "サンダー３",
-      "romaji": "Thunder 3",
-      "label": "26년 3분기",
-      "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQyU4RCVBQyVFQiU4RCU5NCUyMDM"
-    },
-    {
       "id": 195833,
       "title": "피구여왕 단코",
       "baseTitle": "피구여왕 단코",
@@ -438,6 +423,21 @@
       "label": "26년 3분기",
       "path": null,
       "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFRCU5NCVCQyVFQSVCNSVBQyVFQyU5NyVBQyVFQyU5OSU5NSUyMCVFQiU4QiVBOCVFQyVCRCU5NA"
+    },
+    {
+      "id": 207254,
+      "title": "썬더 3",
+      "baseTitle": "썬더 3",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/q23F8cv5ugDh3nLlBr9KoI1xuUm.jpg",
+      "searchTerms": [
+        "썬더 3"
+      ],
+      "exactOnly": true,
+      "native": "サンダー３",
+      "romaji": "Thunder 3",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQyU4RCVBQyVFQiU4RCU5NCUyMDM"
     },
     {
       "id": 196223,
