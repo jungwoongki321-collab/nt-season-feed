@@ -1,6 +1,6 @@
 {
   "season": "2027Q1",
-  "updatedAt": "2026-12-27T21:22:39.268Z",
+  "updatedAt": "2026-12-28T21:28:33.977Z",
   "items": [
     {
       "id": 171630,
@@ -18,6 +18,21 @@
       "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQiU4RCU5NCUyMCVFQyU5QiU5MCVFRCU5NCVCQyVFQyU4QSVBNA"
     },
     {
+      "id": 219548,
+      "title": "스피릿 서클",
+      "baseTitle": "스피릿 서클",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/eJdBP4SpVX96nliyJgEjS4Ams9n.jpg",
+      "searchTerms": [
+        "스피릿 서클"
+      ],
+      "exactOnly": true,
+      "native": "スピリットサークル",
+      "romaji": "Spirit Circle",
+      "label": "27년 1분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQyU4QSVBNCVFRCU5NCVCQyVFQiVBNiVCRiUyMCVFQyU4NCU5QyVFRCU4MSVCNA"
+    },
+    {
       "id": 183960,
       "title": "이세계 먼치킨 -HP1인채로 최강최속 던전 공략-",
       "baseTitle": "이세계 먼치킨",
@@ -32,21 +47,6 @@
       "label": "27년 1분기",
       "path": null,
       "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQyU5RCVCNCVFQyU4NCVCOCVFQSVCMyU4NCUyMCVFQiVBOCVCQyVFQyVCOSU5OCVFRCU4MiVBOCUyMC1IUDElRUMlOUQlQjglRUMlQjElODQlRUIlQTElOUMlMjAlRUMlQjUlOUMlRUElQjAlOTUlRUMlQjUlOUMlRUMlODYlOEQlMjAlRUIlOEQlOTglRUMlQTAlODQlMjAlRUElQjMlQjUlRUIlOUUlQjUt"
-    },
-    {
-      "id": 219548,
-      "title": "스피릿 서클",
-      "baseTitle": "스피릿 서클",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/eJdBP4SpVX96nliyJgEjS4Ams9n.jpg",
-      "searchTerms": [
-        "스피릿 서클"
-      ],
-      "exactOnly": true,
-      "native": "スピリットサークル",
-      "romaji": "Spirit Circle",
-      "label": "27년 1분기",
-      "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQyU4QSVBNCVFRCU5NCVCQyVFQiVBNiVCRiUyMCVFQyU4NCU5QyVFRCU4MSVCNA"
     }
   ]
 }
