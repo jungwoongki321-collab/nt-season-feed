@@ -1,6 +1,6 @@
 {
   "season": "2026Q3",
-  "updatedAt": "2026-12-28T21:28:33.977Z",
+  "updatedAt": "2026-12-29T21:29:13.245Z",
   "items": [
     {
       "id": 196187,
@@ -169,6 +169,21 @@
       "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQiU4RiU4NCVFQSVCNSVCNCVFQyU5OSU5NQ"
     },
     {
+      "id": 199066,
+      "title": "하나오리 양은 전생해서도 싸움이 하고 싶어",
+      "baseTitle": "하나오리 양은 전생해서도 싸움이 하고 싶어",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/olWnBGY7aIpGQAaDPJhYD6mMhWy.jpg",
+      "searchTerms": [
+        "하나오리 양은 전생해서도 싸움이 하고 싶어"
+      ],
+      "exactOnly": true,
+      "native": "花織さんは転生しても喧嘩がしたい",
+      "romaji": "Hanaori-san wa Tensei Shite mo Kenka ga Shitai",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFRCU5NSU5OCVFQiU4MiU5OCVFQyU5OCVBNCVFQiVBNiVBQyUyMCVFQyU5NiU5MSVFQyU5RCU4MCUyMCVFQyVBMCU4NCVFQyU4MyU5RCVFRCU5NSVCNCVFQyU4NCU5QyVFQiU4RiU4NCUyMCVFQyU4QiVCOCVFQyU5QiU4MCVFQyU5RCVCNCUyMCVFRCU5NSU5OCVFQSVCMyVBMCUyMCVFQyU4QiVCNiVFQyU5NiVCNA"
+    },
+    {
       "id": 128757,
       "title": "대전 감사합니다 ~숙녀는 격투 게임을 안 해요~",
       "baseTitle": "대전 감사합니다",
@@ -183,21 +198,6 @@
       "label": "26년 3분기",
       "path": null,
       "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQiU4QyU4MCVFQyVBMCU4NCUyMCVFQSVCMCU5MCVFQyU4MiVBQyVFRCU5NSVBOSVFQiU4QiU4OCVFQiU4QiVBNCUyMH4lRUMlODglOTklRUIlODUlODAlRUIlOEElOTQlMjAlRUElQjIlQTklRUQlODglQUMlMjAlRUElQjIlOEMlRUMlOUUlODQlRUMlOUQlODQlMjAlRUMlOTUlODglMjAlRUQlOTUlQjQlRUMlOUElOTR+"
-    },
-    {
-      "id": 199066,
-      "title": "하나오리 양은 전생해서도 싸움이 하고 싶어",
-      "baseTitle": "하나오리 양은 전생해서도 싸움이 하고 싶어",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/olWnBGY7aIpGQAaDPJhYD6mMhWy.jpg",
-      "searchTerms": [
-        "하나오리 양은 전생해서도 싸움이 하고 싶어"
-      ],
-      "exactOnly": true,
-      "native": "花織さんは転生しても喧嘩がしたい",
-      "romaji": "Hanaori-san wa Tensei Shite mo Kenka ga Shitai",
-      "label": "26년 3분기",
-      "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFRCU5NSU5OCVFQiU4MiU5OCVFQyU5OCVBNCVFQiVBNiVBQyUyMCVFQyU5NiU5MSVFQyU5RCU4MCUyMCVFQyVBMCU4NCVFQyU4MyU5RCVFRCU5NSVCNCVFQyU4NCU5QyVFQiU4RiU4NCUyMCVFQyU4QiVCOCVFQyU5QiU4MCVFQyU5RCVCNCUyMCVFRCU5NSU5OCVFQSVCMyVBMCUyMCVFQyU4QiVCNiVFQyU5NiVCNA"
     },
     {
       "id": 206521,
