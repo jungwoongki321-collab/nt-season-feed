@@ -1,6 +1,6 @@
 {
   "season": "2026Q4",
-  "updatedAt": "2026-12-29T21:29:13.245Z",
+  "updatedAt": "2026-12-30T23:36:04.511Z",
   "items": [
     {
       "id": 212888,
@@ -49,6 +49,21 @@
       "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFRCU5NSU5OSVFQyU4MyU5RCVFRCU5QSU4QyVFQyU5NyU5MCVFQiU4RiU4NCUyMCVFQSVCNSVBQyVFQiVBOSU4RCVFQyU5RCU4MCUyMCVFQyU5RSU4OCVFQiU4QiVBNCE"
     },
     {
+      "id": 213457,
+      "title": "풀 나이트",
+      "baseTitle": "풀 나이트",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/cqskEfsvnA99L6CyykBNAmcbKaY.jpg",
+      "searchTerms": [
+        "풀 나이트"
+      ],
+      "exactOnly": true,
+      "native": "フールナイト",
+      "romaji": "Fool Night",
+      "label": "26년 4분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFRCU5MiU4MCUyMCVFQiU4MiU5OCVFQyU5RCVCNCVFRCU4QSVCOA"
+    },
+    {
       "id": 207329,
       "title": "추방당한 치트 부여 마술사는 자유로운 세컨드 라이프를 구가한다. ~나는 무기만이 아니라 모든 것에 『강화 포인트』를 부여할 수 있고, 내 마음대로 효과를 해제할 수 있는데, 남은 사람들 괜찮겠어?~",
       "baseTitle": "추방당한 치트 부여 마술사는 자유로운 세컨드 라이프를 구가한다.",
@@ -63,21 +78,6 @@
       "label": "26년 4분기",
       "path": null,
       "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQyVCNiU5NCVFQiVCMCVBOSVFQiU4QiVCOSVFRCU5NSU5QyUyMCVFQyVCOSU5OCVFRCU4QSVCOCUyMCVFQiVCNiU4MCVFQyU5NyVBQyUyMCVFQiVBNyU4OCVFQyU4OCVBMCVFQyU4MiVBQyVFQiU4QSU5NCUyMCVFQyU5RSU5MCVFQyU5QyVBMCVFQiVBMSU5QyVFQyU5QSVCNCUyMCVFQyU4NCVCOCVFQyVCQiVBOCVFQiU5MyU5QyUyMCVFQiU5RCVCQyVFQyU5RCVCNCVFRCU5NCU4NCVFQiVBNSVCQyUyMCVFQSVCNSVBQyVFQSVCMCU4MCVFRCU5NSU5QyVFQiU4QiVBNC4lMjB+JUVCJTgyJTk4JUVCJThBJTk0JTIwJUVCJUFDJUI0JUVBJUI4JUIwJUVCJUE3JThDJUVDJTlEJUI0JTIwJUVDJTk1JTg0JUVCJThCJTg4JUVCJTlEJUJDJTIwJUVCJUFBJUE4JUVCJTkzJUEwJTIwJUVBJUIyJTgzJUVDJTk3JTkwJTIwJUUzJTgwJThFJUVBJUIwJTk1JUVEJTk5JTk0JTIwJUVEJThGJUFDJUVDJTlEJUI4JUVEJThBJUI4JUUzJTgwJThGJUVCJUE1JUJDJTIwJUVCJUI2JTgwJUVDJTk3JUFDJUVEJTk1JUEwJTIwJUVDJTg4JTk4JTIwJUVDJTlFJTg4JUVBJUIzJUEwJTJDJTIwJUVCJTgyJUI0JTIwJUVCJUE3JTg4JUVDJTlEJThDJUVCJThDJTgwJUVCJUExJTlDJTIwJUVEJTlBJUE4JUVBJUIzJUJDJUVCJUE1JUJDJTIwJUVEJTk1JUI0JUVDJUEwJTlDJUVEJTk1JUEwJTIwJUVDJTg4JTk4JTIwJUVDJTlFJTg4JUVCJThBJTk0JUVCJThEJUIwJTJDJTIwJUVCJTgyJUE4JUVDJTlEJTgwJTIwJUVDJTgyJUFDJUVCJTlFJThDJUVCJTkzJUE0JTIwJUVBJUI0JTlDJUVDJUIwJUFFJUVBJUIyJUEwJUVDJTk2JUI0JTNGfg"
-    },
-    {
-      "id": 213457,
-      "title": "풀 나이트",
-      "baseTitle": "풀 나이트",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/cqskEfsvnA99L6CyykBNAmcbKaY.jpg",
-      "searchTerms": [
-        "풀 나이트"
-      ],
-      "exactOnly": true,
-      "native": "フールナイト",
-      "romaji": "Fool Night",
-      "label": "26년 4분기",
-      "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFRCU5MiU4MCUyMCVFQiU4MiU5OCVFQyU5RCVCNCVFRCU4QSVCOA"
     },
     {
       "id": 213805,
@@ -247,21 +247,6 @@
       "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PVRBTkslMjBDSEFJUiUyMC0lRUMlQTAlODQlRUMlQjAlQTglMjAlRUMlOUQlOTglRUMlOUUlOTAt"
     },
     {
-      "id": 206774,
-      "title": "마우스 커서로 현실을 조작할 수 있게 됐으니, 여자를 잔뜩 클릭하겠습니다",
-      "baseTitle": "마우스 커서로 현실을 조작할 수 있게 됐으니, 여자를 잔뜩 클릭하겠습니다",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/2jq1jDGlv0k7icIfDrt17uZerEx.jpg",
-      "searchTerms": [
-        "마우스 커서로 현실을 조작할 수 있게 됐으니, 여자를 잔뜩 클릭하겠습니다"
-      ],
-      "exactOnly": true,
-      "native": "マウスカーソルで現実を操作できるようになったので、女の子をいっぱいクリックしまーす",
-      "romaji": "Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onnanoko wo Ippai Click Shimasu",
-      "label": "26년 4분기",
-      "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQiVBNyU4OCVFQyU5QSVCMCVFQyU4QSVBNCUyMCVFQyVCQiVBNCVFQyU4NCU5QyVFQiVBMSU5QyUyMCVFRCU5OCU4NCVFQyU4QiVBNCVFQyU5RCU4NCUyMCVFQyVBMSVCMCVFQyU5RSU5MSVFRCU5NSVBMCUyMCVFQyU4OCU5OCUyMCVFQyU5RSU4OCVFQSVCMiU4QyUyMCVFQiU5MCU5MCVFQyU5QyVCQyVFQiU4QiU4OCUyQyUyMCVFQyU5NyVBQyVFQyU5RSU5MCVFQiVBNSVCQyUyMCVFQyU5RSU5NCVFQiU5QyVBOSUyMCVFRCU4MSVCNCVFQiVBNiVBRCVFRCU5NSU5OCVFQSVCMiVBMCVFQyU4QSVCNSVFQiU4QiU4OCVFQiU4QiVBNA"
-    },
-    {
       "id": 212799,
       "title": "마로니에 왕국의 7인의 기사",
       "baseTitle": "마로니에 왕국의 7인의 기사",
@@ -275,6 +260,21 @@
       "label": "26년 4분기",
       "path": null,
       "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQiVBNyU4OCVFQiVBMSU5QyVFQiU4QiU4OCVFQyU5NyU5MCUyMCVFQyU5OSU5NSVFQSVCNSVBRCVFQyU5RCU5OCUyMDclRUMlOUQlQjglRUMlOUQlOTglMjAlRUElQjglQjAlRUMlODIlQUM"
+    },
+    {
+      "id": 206774,
+      "title": "마우스 커서로 현실을 조작할 수 있게 됐으니, 여자를 잔뜩 클릭하겠습니다",
+      "baseTitle": "마우스 커서로 현실을 조작할 수 있게 됐으니, 여자를 잔뜩 클릭하겠습니다",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/2jq1jDGlv0k7icIfDrt17uZerEx.jpg",
+      "searchTerms": [
+        "마우스 커서로 현실을 조작할 수 있게 됐으니, 여자를 잔뜩 클릭하겠습니다"
+      ],
+      "exactOnly": true,
+      "native": "マウスカーソルで現実を操作できるようになったので、女の子をいっぱいクリックしまーす",
+      "romaji": "Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onnanoko wo Ippai Click Shimasu",
+      "label": "26년 4분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQiVBNyU4OCVFQyU5QSVCMCVFQyU4QSVBNCUyMCVFQyVCQiVBNCVFQyU4NCU5QyVFQiVBMSU5QyUyMCVFRCU5OCU4NCVFQyU4QiVBNCVFQyU5RCU4NCUyMCVFQyVBMSVCMCVFQyU5RSU5MSVFRCU5NSVBMCUyMCVFQyU4OCU5OCUyMCVFQyU5RSU4OCVFQSVCMiU4QyUyMCVFQiU5MCU5MCVFQyU5QyVCQyVFQiU4QiU4OCUyQyUyMCVFQyU5NyVBQyVFQyU5RSU5MCVFQiVBNSVCQyUyMCVFQyU5RSU5NCVFQiU5QyVBOSUyMCVFRCU4MSVCNCVFQiVBNiVBRCVFRCU5NSU5OCVFQSVCMiVBMCVFQyU4QSVCNSVFQiU4QiU4OCVFQiU4QiVBNA"
     },
     {
       "id": 200294,

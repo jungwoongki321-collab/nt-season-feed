@@ -1,6 +1,6 @@
 {
   "season": "2026Q3",
-  "updatedAt": "2026-12-29T21:29:13.245Z",
+  "updatedAt": "2026-12-30T23:36:04.511Z",
   "items": [
     {
       "id": 196187,
@@ -410,21 +410,6 @@
       "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFRCU4RCVCQyVFRCU4RSU5OSVFRCU4QSVCOCUyMCVFQyU5NiVCNCVFQiU5NCU5NSVFQyU4NSU5OA"
     },
     {
-      "id": 195833,
-      "title": "피구여왕 단코",
-      "baseTitle": "피구여왕 단코",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/sZvF473smAN0XktDRj50J8nwtaB.jpg",
-      "searchTerms": [
-        "피구여왕 단코"
-      ],
-      "exactOnly": true,
-      "native": "炎の闘球女 ドッジ弾子",
-      "romaji": "Honoo no Toukyuujyo Dodge Danko",
-      "label": "26년 3분기",
-      "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFRCU5NCVCQyVFQSVCNSVBQyVFQyU5NyVBQyVFQyU5OSU5NSUyMCVFQiU4QiVBOCVFQyVCRCU5NA"
-    },
-    {
       "id": 207254,
       "title": "썬더 3",
       "baseTitle": "썬더 3",
@@ -438,6 +423,21 @@
       "label": "26년 3분기",
       "path": null,
       "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQyU4RCVBQyVFQiU4RCU5NCUyMDM"
+    },
+    {
+      "id": 195833,
+      "title": "피구여왕 단코",
+      "baseTitle": "피구여왕 단코",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/sZvF473smAN0XktDRj50J8nwtaB.jpg",
+      "searchTerms": [
+        "피구여왕 단코"
+      ],
+      "exactOnly": true,
+      "native": "炎の闘球女 ドッジ弾子",
+      "romaji": "Honoo no Toukyuujyo Dodge Danko",
+      "label": "26년 3분기",
+      "path": null,
+      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFRCU5NCVCQyVFQSVCNSVBQyVFQyU5NyVBQyVFQyU5OSU5NSUyMCVFQiU4QiVBOCVFQyVCRCU5NA"
     },
     {
       "id": 196223,
