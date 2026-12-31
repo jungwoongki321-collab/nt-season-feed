@@ -1,473 +1,355 @@
 {
-  "season": "2026Q3",
-  "updatedAt": "2026-12-30T23:36:04.511Z",
+  "season": "2026Q4",
+  "updatedAt": "2026-12-31T21:26:45.964Z",
   "items": [
     {
-      "id": 196187,
-      "title": "슈퍼 뒤에서 담배 피우는 두 사람",
-      "baseTitle": "슈퍼 뒤에서 담배 피우는 두 사람",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/AvsPw0WzdPHw0JJaIYWIE9PgaeZ.jpg",
+      "id": 212888,
+      "title": "템빨 ~아이템의 힘~",
+      "baseTitle": "템빨",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/lhNzw6Cvzo501TByBzFjHPgaH0d.jpg",
       "searchTerms": [
-        "슈퍼 뒤에서 담배 피우는 두 사람"
+        "템빨 ~아이템의 힘~",
+        "템빨"
       ],
       "exactOnly": true,
-      "native": "スーパーの裏でヤニ吸うふたり",
-      "romaji": "Super no Ura de Yani Suu Futari",
-      "label": "26년 3분기",
+      "native": "テムパル～アイテムの力～",
+      "romaji": "Tempal: Item no Chikara",
+      "label": "26년 4분기",
       "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQyU4QSU4OCVFRCU4RCVCQyUyMCVFQiU5MiVBNCVFQyU5NyU5MCVFQyU4NCU5QyUyMCVFQiU4QiVCNCVFQiVCMCVCMCUyMCVFRCU5NCVCQyVFQyU5QSVCMCVFQiU4QSU5NCUyMCVFQiU5MSU5MCUyMCVFQyU4MiVBQyVFQiU5RSU4Qw"
+      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFRCU4NSU5QyVFQiVCOSVBOCUyMH4lRUMlOTUlODQlRUMlOUQlQjQlRUQlODUlOUMlRUMlOUQlOTglMjAlRUQlOUUlOTh+"
     },
     {
-      "id": 207141,
-      "title": "담배 고양이",
-      "baseTitle": "담배 고양이",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/fLBQHEHL952pn7besnryGa7dOvm.jpg",
+      "id": 205909,
+      "title": "반딧불이의 혼례",
+      "baseTitle": "반딧불이의 혼례",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/7U1lWgCkYyvUTFYcinsuhkOxEc9.jpg",
       "searchTerms": [
-        "담배 고양이"
+        "반딧불이의 혼례"
       ],
       "exactOnly": true,
-      "native": "ヤニねこ",
-      "romaji": "Yani Neko",
-      "label": "26년 3분기",
+      "native": "ホタルの嫁入り",
+      "romaji": "Hotaru no Yomeiri",
+      "label": "26년 4분기",
       "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQiU4QiVCNCVFQiVCMCVCMCUyMCVFQSVCMyVBMCVFQyU5NiU5MSVFQyU5RCVCNA"
+      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQiVCMCU5OCVFQiU5NCVBNyVFQiVCNiU4OCVFQyU5RCVCNCVFQyU5RCU5OCUyMCVFRCU5OCVCQyVFQiVBMSU4MA"
     },
     {
-      "id": 180136,
-      "title": "추방당한 전생 중기사는 게임 지식으로 무쌍한다",
-      "baseTitle": "추방당한 전생 중기사는 게임 지식으로 무쌍한다",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/flcyEjfwHECnqgXMGNZsajLg1rv.jpg",
+      "id": 191656,
+      "title": "학생회에도 구멍은 있다!",
+      "baseTitle": "학생회에도 구멍은 있다!",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/3y1N6pPCOsJSSKIaufWpc598QBT.jpg",
       "searchTerms": [
-        "추방당한 전생 중기사는 게임 지식으로 무쌍한다"
+        "학생회에도 구멍은 있다!"
       ],
       "exactOnly": true,
-      "native": "追放された転生重騎士はゲーム知識で無双する",
-      "romaji": "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
-      "label": "26년 3분기",
+      "native": "生徒会にも穴はある！",
+      "romaji": "Seitokai ni mo Ana wa Aru!",
+      "label": "26년 4분기",
       "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQyVCNiU5NCVFQiVCMCVBOSVFQiU4QiVCOSVFRCU5NSU5QyUyMCVFQyVBMCU4NCVFQyU4MyU5RCUyMCVFQyVBNCU5MSVFQSVCOCVCMCVFQyU4MiVBQyVFQiU4QSU5NCUyMCVFQSVCMiU4QyVFQyU5RSU4NCUyMCVFQyVBNyU4MCVFQyU4QiU5RCVFQyU5QyVCQyVFQiVBMSU5QyUyMCVFQiVBQyVCNCVFQyU4QyU4RCVFRCU5NSU5QyVFQiU4QiVBNA"
+      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFRCU5NSU5OSVFQyU4MyU5RCVFRCU5QSU4QyVFQyU5NyU5MCVFQiU4RiU4NCUyMCVFQSVCNSVBQyVFQiVBOSU4RCVFQyU5RCU4MCUyMCVFQyU5RSU4OCVFQiU4QiVBNCE"
     },
     {
-      "id": 187538,
-      "title": "블랙 토치",
-      "baseTitle": "블랙 토치",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/m0Y86byoQXcxbYPdg4pQ8feEjE1.jpg",
+      "id": 213457,
+      "title": "풀 나이트",
+      "baseTitle": "풀 나이트",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/cqskEfsvnA99L6CyykBNAmcbKaY.jpg",
       "searchTerms": [
-        "블랙 토치"
+        "풀 나이트"
       ],
       "exactOnly": true,
-      "native": "BLACK TORCH",
-      "romaji": "BLACK TORCH",
-      "label": "26년 3분기",
+      "native": "フールナイト",
+      "romaji": "Fool Night",
+      "label": "26년 4분기",
       "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQiVCOCU5NCVFQiU5RSU5OSUyMCVFRCU4NiVBMCVFQyVCOSU5OA"
+      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFRCU5MiU4MCUyMCVFQiU4MiU5OCVFQyU5RCVCNCVFRCU4QSVCOA"
     },
     {
-      "id": 210031,
-      "title": "정반대의 너와 나",
-      "baseTitle": "정반대의 너와 나",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/pZ6LLzzdjeUTt481wkOYAyNgqfj.jpg",
+      "id": 207329,
+      "title": "추방당한 치트 부여 마술사는 자유로운 세컨드 라이프를 구가한다. ~나는 무기만이 아니라 모든 것에 『강화 포인트』를 부여할 수 있고, 내 마음대로 효과를 해제할 수 있는데, 남은 사람들 괜찮겠어?~",
+      "baseTitle": "추방당한 치트 부여 마술사는 자유로운 세컨드 라이프를 구가한다.",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/lEUUMZ8zylAPP797UMugdYjuxRP.jpg",
       "searchTerms": [
-        "정반대의 너와 나"
+        "추방당한 치트 부여 마술사는 자유로운 세컨드 라이프를 구가한다. ~나는 무기만이 아니라 모든 것에 『강화 포인트』를 부여할 수 있고, 내 마음대로 효과를 해제할 수 있는데, 남은 사람들 괜찮겠어?~",
+        "추방당한 치트 부여 마술사는 자유로운 세컨드 라이프를 구가한다."
       ],
       "exactOnly": true,
-      "native": "正反対な君と僕 第2期",
-      "romaji": "Seihantai na Kimi to Boku 2nd Season",
-      "label": "26년 3분기",
+      "native": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。　～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～",
+      "romaji": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
+      "label": "26년 4분기",
       "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQyVBMCU5NSVFQiVCMCU5OCVFQiU4QyU4MCVFQyU5RCU5OCUyMCVFQiU4NCU4OCVFQyU5OSU4MCUyMCVFQiU4MiU5OA"
+      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQyVCNiU5NCVFQiVCMCVBOSVFQiU4QiVCOSVFRCU5NSU5QyUyMCVFQyVCOSU5OCVFRCU4QSVCOCUyMCVFQiVCNiU4MCVFQyU5NyVBQyUyMCVFQiVBNyU4OCVFQyU4OCVBMCVFQyU4MiVBQyVFQiU4QSU5NCUyMCVFQyU5RSU5MCVFQyU5QyVBMCVFQiVBMSU5QyVFQyU5QSVCNCUyMCVFQyU4NCVCOCVFQyVCQiVBOCVFQiU5MyU5QyUyMCVFQiU5RCVCQyVFQyU5RCVCNCVFRCU5NCU4NCVFQiVBNSVCQyUyMCVFQSVCNSVBQyVFQSVCMCU4MCVFRCU5NSU5QyVFQiU4QiVBNC4lMjB+JUVCJTgyJTk4JUVCJThBJTk0JTIwJUVCJUFDJUI0JUVBJUI4JUIwJUVCJUE3JThDJUVDJTlEJUI0JTIwJUVDJTk1JTg0JUVCJThCJTg4JUVCJTlEJUJDJTIwJUVCJUFBJUE4JUVCJTkzJUEwJTIwJUVBJUIyJTgzJUVDJTk3JTkwJTIwJUUzJTgwJThFJUVBJUIwJTk1JUVEJTk5JTk0JTIwJUVEJThGJUFDJUVDJTlEJUI4JUVEJThBJUI4JUUzJTgwJThGJUVCJUE1JUJDJTIwJUVCJUI2JTgwJUVDJTk3JUFDJUVEJTk1JUEwJTIwJUVDJTg4JTk4JTIwJUVDJTlFJTg4JUVBJUIzJUEwJTJDJTIwJUVCJTgyJUI0JTIwJUVCJUE3JTg4JUVDJTlEJThDJUVCJThDJTgwJUVCJUExJTlDJTIwJUVEJTlBJUE4JUVBJUIzJUJDJUVCJUE1JUJDJTIwJUVEJTk1JUI0JUVDJUEwJTlDJUVEJTk1JUEwJTIwJUVDJTg4JTk4JTIwJUVDJTlFJTg4JUVCJThBJTk0JUVCJThEJUIwJTJDJTIwJUVCJTgyJUE4JUVDJTlEJTgwJTIwJUVDJTgyJUFDJUVCJTlFJThDJUVCJTkzJUE0JTIwJUVBJUI0JTlDJUVDJUIwJUFFJUVBJUIyJUEwJUVDJTk2JUI0JTNGfg"
     },
     {
-      "id": 187260,
-      "title": "네가 죽을 때까지 사랑하고 싶어",
-      "baseTitle": "네가 죽을 때까지 사랑하고 싶어",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/1R7bBIR1dezvDPoRNdPPRnjM47R.jpg",
+      "id": 213805,
+      "title": "얼음 성벽",
+      "baseTitle": "얼음 성벽",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/etwhO95JBwMJuA0bwrp4KIWFOTC.jpg",
       "searchTerms": [
-        "네가 죽을 때까지 사랑하고 싶어"
+        "얼음 성벽"
       ],
       "exactOnly": true,
-      "native": "きみが死ぬまで恋をしたい",
-      "romaji": "Kimi ga Shinu made Koi wo Shitai",
-      "label": "26년 3분기",
+      "native": "氷の城壁 第2期",
+      "romaji": "Koori no Jouheki 2nd Season",
+      "label": "26년 4분기",
       "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQiU4NCVBNCVFQSVCMCU4MCUyMCVFQyVBMyVCRCVFQyU5RCU4NCUyMCVFQiU5NSU4QyVFQSVCOSU4QyVFQyVBNyU4MCUyMCVFQyU4MiVBQyVFQiU5RSU5MSVFRCU5NSU5OCVFQSVCMyVBMCUyMCVFQyU4QiVCNiVFQyU5NiVCNA"
+      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQyU5NiVCQyVFQyU5RCU4QyUyMCVFQyU4NCVCMSVFQiVCMiVCRA"
     },
     {
-      "id": 208044,
-      "title": "낙제 현자의 학원 무쌍 ~두 번째 전생, S랭크 치트 마술사 모험록~",
-      "baseTitle": "낙제 현자의 학원 무쌍",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/b2FoMcfgBuCYvRUbZ1zjNNbGAa6.jpg",
+      "id": 208025,
+      "title": "다크서머너와 썸을 탔다",
+      "baseTitle": "다크서머너와 썸을 탔다",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/c9Fe03wMgDxY88RpKLTeG20OSGW.jpg",
       "searchTerms": [
-        "낙제 현자의 학원 무쌍 ~두 번째 전생, S랭크 치트 마술사 모험록~",
-        "낙제 현자의 학원 무쌍"
+        "다크서머너와 썸을 탔다"
       ],
       "exactOnly": true,
-      "native": "落第賢者の学院無双～二度目の転生、Sランクチート魔術師冒険録～",
-      "romaji": "Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S-Rank Cheat Majutsushi Bouken-roku",
-      "label": "26년 3분기",
+      "native": "ダークサモナーとデキている",
+      "romaji": "Dark Summoner to Dekiteiru",
+      "label": "26년 4분기",
       "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQiU4MiU5OSVFQyVBMCU5QyUyMCVFRCU5OCU4NCVFQyU5RSU5MCVFQyU5RCU5OCUyMCVFRCU5NSU5OSVFQyU5QiU5MCUyMCVFQiVBQyVCNCVFQyU4QyU4RCUyMH4lRUIlOTElOTAlMjAlRUIlQjIlODglRUMlQTclQjglMjAlRUMlQTAlODQlRUMlODMlOUQlMkMlMjBTJUVCJTlFJUFEJUVEJTgxJUFDJTIwJUVDJUI5JTk4JUVEJThBJUI4JTIwJUVCJUE3JTg4JUVDJTg4JUEwJUVDJTgyJUFDJTIwJUVCJUFBJUE4JUVEJTk3JTk4JUVCJUExJTlEfg"
+      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQiU4QiVBNCVFRCU4MSVBQyVFQyU4NCU5QyVFQiVBOCVCOCVFQiU4NCU4OCVFQyU5OSU4MCUyMCVFQyU4RCVCOCVFQyU5RCU4NCUyMCVFRCU4MyU5NCVFQiU4QiVBNA"
     },
     {
-      "id": 177699,
-      "title": "공각기동대",
-      "baseTitle": "공각기동대",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/iaitAgE45WIilgVUZxabJSH4eR5.jpg",
+      "id": 202250,
+      "title": "빌려준 마력은 【리볼빙】으로 강제징수",
+      "baseTitle": "빌려준 마력은 【리볼빙】으로 강제징수",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/3IxYsKJGSlxy6GDnFBIx7UJc5nP.jpg",
       "searchTerms": [
-        "공각기동대"
+        "빌려준 마력은 【리볼빙】으로 강제징수"
       ],
       "exactOnly": true,
-      "native": "攻殻機動隊 THE GHOST IN THE SHELL",
-      "romaji": "Koukaku Kidoutai: THE GHOST IN THE SHELL",
-      "label": "26년 3분기",
+      "native": "貸した魔力は【リボ払い】で強制徴収",
+      "romaji": "Kashita Maryoku wa [Revo Barai] de Kyousei Choushuu",
+      "label": "26년 4분기",
       "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQSVCMyVCNSVFQSVCMCU4MSVFQSVCOCVCMCVFQiU4RiU5OSVFQiU4QyU4MA"
+      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQiVCOSU4QyVFQiVBMCVBNCVFQyVBNCU4MCUyMCVFQiVBNyU4OCVFQiVBMCVBNSVFQyU5RCU4MCUyMCVFMyU4MCU5MCVFQiVBNiVBQyVFQiVCMyVCQyVFQiVCOSU5OSVFMyU4MCU5MSVFQyU5QyVCQyVFQiVBMSU5QyUyMCVFQSVCMCU5NSVFQyVBMCU5QyVFQyVBNyU5NSVFQyU4OCU5OA"
     },
     {
-      "id": 190569,
-      "title": "천막의 자두가르",
-      "baseTitle": "천막의 자두가르",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/ycNrnSmNAgVY95UrEadZgT36q87.jpg",
+      "id": 209219,
+      "title": "전생 고블린인데 질문 있어?",
+      "baseTitle": "전생 고블린인데 질문 있어?",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/5uH40zb9kyDSvDwCdUApK0vDY1S.jpg",
       "searchTerms": [
-        "천막의 자두가르"
+        "전생 고블린인데 질문 있어?"
       ],
       "exactOnly": true,
-      "native": "天幕のジャードゥーガル",
-      "romaji": "Tenmaku no Jaadugar",
-      "label": "26년 3분기",
+      "native": "転生ゴブリンだけど質問ある？",
+      "romaji": "Tensei Goblin Dakedo Shitsumon Aru?",
+      "label": "26년 4분기",
       "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQyVCMiU5QyVFQiVBNyU4OSVFQyU5RCU5OCUyMCVFQyU5RSU5MCVFQiU5MSU5MCVFQSVCMCU4MCVFQiVBNSVCNA"
+      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQyVBMCU4NCVFQyU4MyU5RCUyMCVFQSVCMyVBMCVFQiVCOCU5NCVFQiVBNiVCMCVFQyU5RCVCOCVFQiU4RCVCMCUyMCVFQyVBNyU4OCVFQiVBQyVCOCUyMCVFQyU5RSU4OCVFQyU5NiVCNCUzRg"
     },
     {
-      "id": 204466,
-      "title": "소녀 괴수 캐러멜리제",
-      "baseTitle": "소녀 괴수 캐러멜리제",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/917gtQDW7OPxPz0xNNpMS4UpiRU.jpg",
+      "id": 204011,
+      "title": "PSYREN -사이렌-",
+      "baseTitle": "PSYREN",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/EQNjH4oeCm9pD58fi2s4WZyjgA.jpg",
       "searchTerms": [
-        "소녀 괴수 캐러멜리제"
+        "PSYREN -사이렌-",
+        "PSYREN"
       ],
       "exactOnly": true,
-      "native": "乙女怪獣キャラメリゼ",
-      "romaji": "Otome Kaijuu Caraméliser",
-      "label": "26년 3분기",
+      "native": "PSYREN -サイレン-",
+      "romaji": "PSYЯEN",
+      "label": "26년 4분기",
       "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQyU4NiU4QyVFQiU4NSU4MCUyMCVFQSVCNCVCNCVFQyU4OCU5OCUyMCVFQyVCQSU5MCVFQiU5RiVBQyVFQiVBOSU5QyVFQiVBNiVBQyVFQyVBMCU5Qw"
+      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PVBTWVJFTiUyMC0lRUMlODIlQUMlRUMlOUQlQjQlRUIlQTAlOEMt"
     },
     {
-      "id": 184356,
-      "title": "도굴왕",
-      "baseTitle": "도굴왕",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/1VYDx4K8TYoEaKiBA0FY6UameFx.jpg",
+      "id": 206401,
+      "title": "FX 전사 쿠루미",
+      "baseTitle": "FX 전사 쿠루미",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/2zGX52rRRun0338xoJrDU0maErk.jpg",
       "searchTerms": [
-        "도굴왕"
+        "FX 전사 쿠루미"
       ],
       "exactOnly": true,
-      "native": "도굴왕",
-      "romaji": "Dogul Wang",
-      "label": "26년 3분기",
+      "native": "FX戦士くるみちゃん",
+      "romaji": "FX Senshi Kurumi-chan",
+      "label": "26년 4분기",
       "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQiU4RiU4NCVFQSVCNSVCNCVFQyU5OSU5NQ"
+      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PUZYJTIwJUVDJUEwJTg0JUVDJTgyJUFDJTIwJUVDJUJGJUEwJUVCJUEzJUE4JUVCJUFGJUI4"
     },
     {
-      "id": 199066,
-      "title": "하나오리 양은 전생해서도 싸움이 하고 싶어",
-      "baseTitle": "하나오리 양은 전생해서도 싸움이 하고 싶어",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/olWnBGY7aIpGQAaDPJhYD6mMhWy.jpg",
+      "id": 195571,
+      "title": "주홍색 가면",
+      "baseTitle": "주홍색 가면",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/uJ0dDggnfh12fpEG5fG6SIAYObK.jpg",
       "searchTerms": [
-        "하나오리 양은 전생해서도 싸움이 하고 싶어"
+        "주홍색 가면"
       ],
       "exactOnly": true,
-      "native": "花織さんは転生しても喧嘩がしたい",
-      "romaji": "Hanaori-san wa Tensei Shite mo Kenka ga Shitai",
-      "label": "26년 3분기",
+      "native": "朱色の仮面",
+      "romaji": "Shuiro no Kamen",
+      "label": "26년 4분기",
       "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFRCU5NSU5OCVFQiU4MiU5OCVFQyU5OCVBNCVFQiVBNiVBQyUyMCVFQyU5NiU5MSVFQyU5RCU4MCUyMCVFQyVBMCU4NCVFQyU4MyU5RCVFRCU5NSVCNCVFQyU4NCU5QyVFQiU4RiU4NCUyMCVFQyU4QiVCOCVFQyU5QiU4MCVFQyU5RCVCNCUyMCVFRCU5NSU5OCVFQSVCMyVBMCUyMCVFQyU4QiVCNiVFQyU5NiVCNA"
+      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQyVBMyVCQyVFRCU5OSU4RCVFQyU4MyU4OSUyMCVFQSVCMCU4MCVFQiVBOSVCNA"
     },
     {
-      "id": 128757,
-      "title": "대전 감사합니다 ~숙녀는 격투 게임을 안 해요~",
-      "baseTitle": "대전 감사합니다",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/zGNd9CG8RKovJXD2vDAPoE8bOzm.jpg",
+      "id": 211877,
+      "title": "여친의 친구",
+      "baseTitle": "여친의 친구",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/rT7WxYIaecmLPzbelYcij27E1Nj.jpg",
       "searchTerms": [
-        "대전 감사합니다 ~숙녀는 격투 게임을 안 해요~",
-        "대전 감사합니다"
+        "여친의 친구"
       ],
       "exactOnly": true,
-      "native": "対ありでした。 ～お嬢さまは格闘ゲームなんてしない～",
-      "romaji": "Tai-Ari deshita.: Ojou-sama wa Kakutou Game nante Shinai",
-      "label": "26년 3분기",
+      "native": "彼女の友達",
+      "romaji": "Kanojo no Tomodachi",
+      "label": "26년 4분기",
       "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQiU4QyU4MCVFQyVBMCU4NCUyMCVFQSVCMCU5MCVFQyU4MiVBQyVFRCU5NSVBOSVFQiU4QiU4OCVFQiU4QiVBNCUyMH4lRUMlODglOTklRUIlODUlODAlRUIlOEElOTQlMjAlRUElQjIlQTklRUQlODglQUMlMjAlRUElQjIlOEMlRUMlOUUlODQlRUMlOUQlODQlMjAlRUMlOTUlODglMjAlRUQlOTUlQjQlRUMlOUElOTR+"
+      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQyU5NyVBQyVFQyVCOSU5QyVFQyU5RCU5OCUyMCVFQyVCOSU5QyVFQSVCNSVBQw"
     },
     {
-      "id": 206521,
-      "title": "월드 이즈 댄싱",
-      "baseTitle": "월드 이즈 댄싱",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/yl4pOrnye3VI47r4VUaASCAfdF0.jpg",
+      "id": 199007,
+      "title": "#좀비를 찾습니다",
+      "baseTitle": "#좀비를 찾습니다",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/l3t6SMlnRzJ9fHSlBAw9vMpws6h.jpg",
       "searchTerms": [
-        "월드 이즈 댄싱"
+        "#좀비를 찾습니다"
       ],
       "exactOnly": true,
-      "native": "ワールド イズ ダンシング",
-      "romaji": "World Is Dancing",
-      "label": "26년 3분기",
+      "native": "#ゾンビさがしてます",
+      "romaji": "#Zombie Sagashitemasu",
+      "label": "26년 4분기",
       "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQyU5QiU5NCVFQiU5MyU5QyUyMCVFQyU5RCVCNCVFQyVBNiU4OCUyMCVFQiU4QyU4NCVFQyU4QiVCMQ"
+      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSUyMyVFQyVBMiU4MCVFQiVCOSU4NCVFQiVBNSVCQyUyMCVFQyVCMCVCRSVFQyU4QSVCNSVFQiU4QiU4OCVFQiU4QiVBNA"
     },
     {
-      "id": 207674,
-      "title": "뒤에 있는 카무이 씨",
-      "baseTitle": "뒤에 있는 카무이 씨",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/1Ehe9vDtdUzGaIDkHXYFWHAi8xl.jpg",
+      "id": 178868,
+      "title": "마법기사 레이어스",
+      "baseTitle": "마법기사 레이어스",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/92eTKEQR2aSGEXKqGLiVHpdNsUm.jpg",
       "searchTerms": [
-        "뒤에 있는 카무이 씨"
+        "마법기사 레이어스"
       ],
       "exactOnly": true,
-      "native": "うしろの正面カムイさん",
-      "romaji": "Ushiro no Shoumen Kamui-san",
-      "label": "26년 3분기",
+      "native": "魔法騎士レイアース (2026)",
+      "romaji": "Magic Knight Rayearth (2026)",
+      "label": "26년 4분기",
       "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQiU5MiVBNCVFQyU5NyU5MCUyMCVFQyU5RSU4OCVFQiU4QSU5NCUyMCVFQyVCOSVCNCVFQiVBQyVCNCVFQyU5RCVCNCUyMCVFQyU5NCVBOA"
+      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQiVBNyU4OCVFQiVCMiU5NSVFQSVCOCVCMCVFQyU4MiVBQyUyMCVFQiVBMCU4OCVFQyU5RCVCNCVFQyU5NiVCNCVFQyU4QSVBNA"
     },
     {
-      "id": 203880,
-      "title": "레이와의 다라 씨",
-      "baseTitle": "레이와의 다라 씨",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/Aws3NlD6oIw0swn3URHeG4tKGJJ.jpg",
+      "id": 209499,
+      "title": "TANK CHAIR -전차 의자-",
+      "baseTitle": "TANK CHAIR",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/xNdvjN3BwdaNdddrPjNlA1CEhHK.jpg",
       "searchTerms": [
-        "레이와의 다라 씨"
+        "TANK CHAIR -전차 의자-",
+        "TANK CHAIR"
       ],
       "exactOnly": true,
-      "native": "令和のダラさん",
-      "romaji": "Reiwa no Dara-san",
-      "label": "26년 3분기",
+      "native": "TANK CHAIR-戦車椅子-",
+      "romaji": "TANK CHAIR: Sensha Isu",
+      "label": "26년 4분기",
       "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQiVBMCU4OCVFQyU5RCVCNCVFQyU5OSU4MCVFQyU5RCU5OCUyMCVFQiU4QiVBNCVFQiU5RCVCQyUyMCVFQyU5NCVBOA"
+      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PVRBTkslMjBDSEFJUiUyMC0lRUMlQTAlODQlRUMlQjAlQTglMjAlRUMlOUQlOTglRUMlOUUlOTAt"
     },
     {
-      "id": 203490,
-      "title": "우리 남동생들이 죄송합니다",
-      "baseTitle": "우리 남동생들이 죄송합니다",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/sFSwNfxWxDGAjfbbzEJYz9BUIbC.jpg",
+      "id": 212799,
+      "title": "마로니에 왕국의 7인의 기사",
+      "baseTitle": "마로니에 왕국의 7인의 기사",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/lAZiG9J85MlQByP8TqpWTzwp1M5.jpg",
       "searchTerms": [
-        "우리 남동생들이 죄송합니다"
+        "마로니에 왕국의 7인의 기사"
       ],
       "exactOnly": true,
-      "native": "うちの弟どもがすみません",
-      "romaji": "Uchi no Otouto-domo ga Sumimasen",
-      "label": "26년 3분기",
+      "native": "マロニエ王国の七人の騎士",
+      "romaji": "Marronnier Oukoku no Shichinin no Kishi",
+      "label": "26년 4분기",
       "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQyU5QSVCMCVFQiVBNiVBQyUyMCVFQiU4MiVBOCVFQiU4RiU5OSVFQyU4MyU5RCVFQiU5MyVBNCVFQyU5RCVCNCUyMCVFQyVBMyU4NCVFQyU4NiVBMSVFRCU5NSVBOSVFQiU4QiU4OCVFQiU4QiVBNA"
+      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQiVBNyU4OCVFQiVBMSU5QyVFQiU4QiU4OCVFQyU5NyU5MCUyMCVFQyU5OSU5NSVFQSVCNSVBRCVFQyU5RCU5OCUyMDclRUMlOUQlQjglRUMlOUQlOTglMjAlRUElQjglQjAlRUMlODIlQUM"
     },
     {
-      "id": 188525,
-      "title": "이거 그리고 죽어",
-      "baseTitle": "이거 그리고 죽어",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/kX2xXQTGNPtr2uEn33puDZeMVx7.jpg",
+      "id": 206774,
+      "title": "마우스 커서로 현실을 조작할 수 있게 됐으니, 여자를 잔뜩 클릭하겠습니다",
+      "baseTitle": "마우스 커서로 현실을 조작할 수 있게 됐으니, 여자를 잔뜩 클릭하겠습니다",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/2jq1jDGlv0k7icIfDrt17uZerEx.jpg",
       "searchTerms": [
-        "이거 그리고 죽어"
+        "마우스 커서로 현실을 조작할 수 있게 됐으니, 여자를 잔뜩 클릭하겠습니다"
       ],
       "exactOnly": true,
-      "native": "これ描いて死ね",
-      "romaji": "Kore Kaite Shine",
-      "label": "26년 3분기",
+      "native": "マウスカーソルで現実を操作できるようになったので、女の子をいっぱいクリックしまーす",
+      "romaji": "Mouse Cursor de Genjitsu wo Sousa Dekiru You ni Natta node, Onnanoko wo Ippai Click Shimasu",
+      "label": "26년 4분기",
       "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQyU5RCVCNCVFQSVCMSVCMCUyMCVFQSVCNyVCOCVFQiVBNiVBQyVFQSVCMyVBMCUyMCVFQyVBMyVCRCVFQyU5NiVCNA"
+      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQiVBNyU4OCVFQyU5QSVCMCVFQyU4QSVBNCUyMCVFQyVCQiVBNCVFQyU4NCU5QyVFQiVBMSU5QyUyMCVFRCU5OCU4NCVFQyU4QiVBNCVFQyU5RCU4NCUyMCVFQyVBMSVCMCVFQyU5RSU5MSVFRCU5NSVBMCUyMCVFQyU4OCU5OCUyMCVFQyU5RSU4OCVFQSVCMiU4QyUyMCVFQiU5MCU5MCVFQyU5QyVCQyVFQiU4QiU4OCUyQyUyMCVFQyU5NyVBQyVFQyU5RSU5MCVFQiVBNSVCQyUyMCVFQyU5RSU5NCVFQiU5QyVBOSUyMCVFRCU4MSVCNCVFQiVBNiVBRCVFRCU5NSU5OCVFQSVCMiVBMCVFQyU4QSVCNSVFQiU4QiU4OCVFQiU4QiVBNA"
     },
     {
-      "id": 208225,
-      "title": "「널 사랑할 생각은 없어」라던 차기 공작님이 어째선지 제게 푹 빠졌어요",
-      "baseTitle": "「널 사랑할 생각은 없어」라던 차기 공작님이 어째선지 제게 푹 빠졌어요",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/yr6dl4TYfG9EznBmM8fUqlo3ewd.jpg",
+      "id": 200294,
+      "title": "초능력 순경! 쵸죠 선배",
+      "baseTitle": "초능력 순경! 쵸죠 선배",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/nyKhYyqk9f5ttGV0qMTPYLeFkyP.jpg",
       "searchTerms": [
-        "「널 사랑할 생각은 없어」라던 차기 공작님이 어째선지 제게 푹 빠졌어요"
+        "초능력 순경! 쵸죠 선배"
       ],
       "exactOnly": true,
-      "native": "「きみを愛する気はない」と言った次期公爵様がなぜか溺愛してきます",
-      "romaji": "\"Kimi wo Aisuru Ki wa nai\" to Itta Jiki Koushaku-sama ga Naze ka Dekiai Shitekimasu",
-      "label": "26년 3분기",
+      "native": "超巡！超条先輩",
+      "romaji": "Choujun! Choujou Senpai",
+      "label": "26년 4분기",
       "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFMyU4MCU4QyVFQiU4NCU5MCUyMCVFQyU4MiVBQyVFQiU5RSU5MSVFRCU5NSVBMCUyMCVFQyU4MyU5RCVFQSVCMCU4MSVFQyU5RCU4MCUyMCVFQyU5NyU4NiVFQyU5NiVCNCVFMyU4MCU4RCVFQiU5RCVCQyVFQiU4RCU5OCUyMCVFQyVCMCVBOCVFQSVCOCVCMCUyMCVFQSVCMyVCNSVFQyU5RSU5MSVFQiU4QiU5OCVFQyU5RCVCNCUyMCVFQyU5NiVCNCVFQyVBNyVCOCVFQyU4NCVBMCVFQyVBNyU4MCUyMCVFQyVBMCU5QyVFQSVCMiU4QyUyMCVFRCU5MSVCOSUyMCVFQiVCOSVBMCVFQyVBMSU4QyVFQyU5NiVCNCVFQyU5QSU5NA"
+      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQyVCNCU4OCVFQiU4QSVBNSVFQiVBMCVBNSUyMCVFQyU4OCU5QyVFQSVCMiVCRCElMjAlRUMlQjUlQjglRUMlQTMlQTAlMjAlRUMlODQlQTAlRUIlQjAlQjA"
     },
     {
-      "id": 196356,
-      "title": "구박하지 않는 계모와 언니들",
-      "baseTitle": "구박하지 않는 계모와 언니들",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/sGnT4zKhXbUQtbcjjGzNzSaWvHI.jpg",
+      "id": 202079,
+      "title": "아저씨는 귀여운 것을 좋아해",
+      "baseTitle": "아저씨는 귀여운 것을 좋아해",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/e5SBbNvz6Fz0jfOXm8yI0CdPZYe.jpg",
       "searchTerms": [
-        "구박하지 않는 계모와 언니들"
+        "아저씨는 귀여운 것을 좋아해"
       ],
       "exactOnly": true,
-      "native": "いびってこない義母と義姉",
-      "romaji": "Ibitte Konai Gibo to Gishi",
-      "label": "26년 3분기",
+      "native": "おじさんはカワイイものがお好き。",
+      "romaji": "Oji-san wa Kawaii Mono ga Osuki.",
+      "label": "26년 4분기",
       "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQSVCNSVBQyVFQiVCMCU5NSVFRCU5NSU5OCVFQyVBNyU4MCUyMCVFQyU5NSU4QSVFQiU4QSU5NCUyMCVFQSVCMyU4NCVFQiVBQSVBOCVFQyU5OSU4MCUyMCVFQyU5NiVCOCVFQiU4QiU4OCVFQiU5MyVBNA"
+      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQyU5NSU4NCVFQyVBMCU4MCVFQyU5NCVBOCVFQiU4QSU5NCUyMCVFQSVCNyU4MCVFQyU5NyVBQyVFQyU5QSVCNCUyMCVFQSVCMiU4MyVFQyU5RCU4NCUyMCVFQyVBMiU4QiVFQyU5NSU4NCVFRCU5NSVCNA"
     },
     {
-      "id": 204060,
-      "title": "철냄비 짱!",
-      "baseTitle": "철냄비 짱!",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/du37GaThbc824q4wjfdSRtjEuJA.jpg",
+      "id": 209463,
+      "title": "바람의 저편",
+      "baseTitle": "바람의 저편",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/rHI61poyqC6GF0HRurV6Hq12K81.jpg",
       "searchTerms": [
-        "철냄비 짱!"
+        "바람의 저편"
       ],
       "exactOnly": true,
-      "native": "鉄鍋のジャン！",
-      "romaji": "Tetsunabe no Jan!",
-      "label": "26년 3분기",
+      "native": "彼方から",
+      "romaji": "Kanata Kara",
+      "label": "26년 4분기",
       "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQyVCMiVBMCVFQiU4MyU4NCVFQiVCOSU4NCUyMCVFQyVBNyVCMSE"
+      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQiVCMCU5NCVFQiU5RSU4QyVFQyU5RCU5OCUyMCVFQyVBMCU4MCVFRCU4RSVCOA"
     },
     {
-      "id": 207809,
-      "title": "하늘은 붉은 강가",
-      "baseTitle": "하늘은 붉은 강가",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/wWlfBMTA7VygmYC4KUg2qLWJGmv.jpg",
+      "id": 188034,
+      "title": "걸즈 앤 판처 좀 더 러브러브 작전입니다!",
+      "baseTitle": "걸즈 앤 판처 좀 더 러브러브 작전입니다!",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/8OqPFD6zktmAqagok3BuCHNojv6.jpg",
       "searchTerms": [
-        "하늘은 붉은 강가"
+        "걸즈 앤 판처 좀 더 러브러브 작전입니다!"
       ],
       "exactOnly": true,
-      "native": "天は赤い河のほとり",
-      "romaji": "Sora wa Akai Kawa no Hotori",
-      "label": "26년 3분기",
+      "native": "ガールズ＆パンツァー もっとらぶらぶ作戦です！",
+      "romaji": "Girls und Panzer: Motto Love Love Sakusen desu!",
+      "label": "26년 4분기",
       "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFRCU5NSU5OCVFQiU4QSU5OCVFQyU5RCU4MCUyMCVFQiVCNiU4OSVFQyU5RCU4MCUyMCVFQSVCMCU5NSVFQSVCMCU4MA"
+      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQSVCMSVCOCVFQyVBNiU4OCUyMCVFQyU5NSVBNCUyMCVFRCU4QyU5MCVFQyVCMiU5OCUyMCVFQyVBMiU4MCUyMCVFQiU4RCU5NCUyMCVFQiU5RiVBQyVFQiVCOCU4QyVFQiU5RiVBQyVFQiVCOCU4QyUyMCVFQyU5RSU5MSVFQyVBMCU4NCVFQyU5RSU4NSVFQiU4QiU4OCVFQiU4QiVBNCE"
     },
     {
-      "id": 209669,
-      "title": "아름다운 그대에게",
-      "baseTitle": "아름다운 그대에게",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/4BoA0q0oh1FJiRe9PlZCxlqX26T.jpg",
+      "id": 216557,
+      "title": "개구리 중사 케로로☆",
+      "baseTitle": "개구리 중사 케로로☆",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/9ifgbxI7iCw6BhNx1IihJzoYb7c.jpg",
       "searchTerms": [
-        "아름다운 그대에게"
+        "개구리 중사 케로로☆"
       ],
       "exactOnly": true,
-      "native": "花ざかりの君たちへ 第2期",
-      "romaji": "Hanazakari no Kimitachi e 2nd Season",
-      "label": "26년 3분기",
+      "native": "ケロロ軍曹☆",
+      "romaji": "Keroro Gunsou☆",
+      "label": "26년 4분기",
       "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQyU5NSU4NCVFQiVBNiU4NCVFQiU4QiVBNCVFQyU5QSVCNCUyMCVFQSVCNyVCOCVFQiU4QyU4MCVFQyU5NyU5MCVFQSVCMiU4Qw"
-    },
-    {
-      "id": 206249,
-      "title": "이와모토 선배의 추천",
-      "baseTitle": "이와모토 선배의 추천",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/kkK5nwGKtsFj4r6GnH1meNi6V0G.jpg",
-      "searchTerms": [
-        "이와모토 선배의 추천"
-      ],
-      "exactOnly": true,
-      "native": "岩元先輩ノ推薦",
-      "romaji": "Iwamoto-senpai no Suisen",
-      "label": "26년 3분기",
-      "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQyU5RCVCNCVFQyU5OSU4MCVFQiVBQSVBOCVFRCU4NiVBMCUyMCVFQyU4NCVBMCVFQiVCMCVCMCVFQyU5RCU5OCUyMCVFQyVCNiU5NCVFQyVCMiU5Qw"
-    },
-    {
-      "id": 200230,
-      "title": "렛츠고 괴기조",
-      "baseTitle": "렛츠고 괴기조",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/aG1QvIlwcwH7muK42tCCvMc05e0.jpg",
-      "searchTerms": [
-        "렛츠고 괴기조"
-      ],
-      "exactOnly": true,
-      "native": "レッツゴー怪奇組",
-      "romaji": "Let's Go Kaikigumi",
-      "label": "26년 3분기",
-      "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQiVBMCU5QiVFQyVCOCVBMCVFQSVCMyVBMCUyMCVFQSVCNCVCNCVFQSVCOCVCMCVFQyVBMSVCMA"
-    },
-    {
-      "id": 205068,
-      "title": "원룸 조교님",
-      "baseTitle": "원룸 조교님",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/zzbeKT5r0VKAtvvs4fja6KdqKXO.jpg",
-      "searchTerms": [
-        "원룸 조교님"
-      ],
-      "exactOnly": true,
-      "native": "원룸 조교님",
-      "romaji": "Wollum Jogyonim",
-      "label": "26년 3분기",
-      "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQyU5QiU5MCVFQiVBMyVCOCUyMCVFQyVBMSVCMCVFQSVCNSU5MCVFQiU4QiU5OA"
-    },
-    {
-      "id": 213666,
-      "title": "퍼펙트 어딕션",
-      "baseTitle": "퍼펙트 어딕션",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/Aal2qmznvyG7zUHAeZI5cOHHO1e.jpg",
-      "searchTerms": [
-        "퍼펙트 어딕션"
-      ],
-      "exactOnly": true,
-      "native": "パーフェクトアディクション",
-      "romaji": "Perfect Addiction",
-      "label": "26년 3분기",
-      "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFRCU4RCVCQyVFRCU4RSU5OSVFRCU4QSVCOCUyMCVFQyU5NiVCNCVFQiU5NCU5NSVFQyU4NSU5OA"
-    },
-    {
-      "id": 207254,
-      "title": "썬더 3",
-      "baseTitle": "썬더 3",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/q23F8cv5ugDh3nLlBr9KoI1xuUm.jpg",
-      "searchTerms": [
-        "썬더 3"
-      ],
-      "exactOnly": true,
-      "native": "サンダー３",
-      "romaji": "Thunder 3",
-      "label": "26년 3분기",
-      "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQyU4RCVBQyVFQiU4RCU5NCUyMDM"
-    },
-    {
-      "id": 195833,
-      "title": "피구여왕 단코",
-      "baseTitle": "피구여왕 단코",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/sZvF473smAN0XktDRj50J8nwtaB.jpg",
-      "searchTerms": [
-        "피구여왕 단코"
-      ],
-      "exactOnly": true,
-      "native": "炎の闘球女 ドッジ弾子",
-      "romaji": "Honoo no Toukyuujyo Dodge Danko",
-      "label": "26년 3분기",
-      "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFRCU5NCVCQyVFQSVCNSVBQyVFQyU5NyVBQyVFQyU5OSU5NSUyMCVFQiU4QiVBOCVFQyVCRCU5NA"
-    },
-    {
-      "id": 196223,
-      "title": "사이보그 009 네메시스",
-      "baseTitle": "사이보그 009 네메시스",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/j5QYqbk0PvESqYgkeI5D1TvyDwn.jpg",
-      "searchTerms": [
-        "사이보그 009 네메시스"
-      ],
-      "exactOnly": true,
-      "native": "サイボーグ009 ネメシス",
-      "romaji": "Cyborg 009: Nemesis",
-      "label": "26년 3분기",
-      "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQyU4MiVBQyVFQyU5RCVCNCVFQiVCMyVCNCVFQSVCNyVCOCUyMDAwOSUyMCVFQiU4NCVBNCVFQiVBOSU5NCVFQyU4QiU5QyVFQyU4QSVBNA"
-    },
-    {
-      "id": 154122,
-      "title": "나노리스트",
-      "baseTitle": "나노리스트",
-      "coverUrl": "https://image.tmdb.org/t/p/w342/nysoAvyf8yuVpP5FurVxz1Uu9PM.jpg",
-      "searchTerms": [
-        "나노리스트"
-      ],
-      "exactOnly": true,
-      "native": "나노리스트",
-      "romaji": "Nano List",
-      "label": "26년 3분기",
-      "path": null,
-      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQiU4MiU5OCVFQiU4NSVCOCVFQiVBNiVBQyVFQyU4QSVBNCVFRCU4QSVCOA"
+      "url": "https://newtoki1.org/manhwa/__q/a2luZD1tYW5od2Emc3R4PSVFQSVCMCU5QyVFQSVCNSVBQyVFQiVBNiVBQyUyMCVFQyVBNCU5MSVFQyU4MiVBQyUyMCVFQyVCQyU4MCVFQiVBMSU5QyVFQiVBMSU5QyVFMiU5OCU4Ng"
     }
   ]
 }
